@@ -1,0 +1,153 @@
+
+
+#remover bin
+rm -rf bin
+
+#javac
+javac -encoding UTF-8 -d bin -cp "lib/gson-2.10.1.jar" \
+  src/app/*.java \
+  src/dto/*.java \
+  src/messaging/*.java \
+  src/model/*.java \
+  src/model/enums/*.java \
+  src/service/*.java \
+  src/simulation/*.java \
+  src/stats/*.java
+
+
+# =========================# =========================# =========================
+# JSON_FIXED (segue o JSON )
+# =========================# =========================# =========================
+
+# Usar se quiser ver semáforos adaptativos com o caminho exatamente como está no JSON e MUITO tráfego
+java -Dsd.load=HIGH   -Dsd.tlTiming=ADAPTIVE -cp bin:lib/gson-2.10.1.jar app.Main JSON_FIXED
+
+# Usar se quiser comparar com o cenário anterior mas com tempos FIXOS nos semáforos
+java -Dsd.load=HIGH   -Dsd.tlTiming=FIXED    -cp bin:lib/gson-2.10.1.jar app.Main JSON_FIXED
+
+# Usar se quiser ver semáforos adaptativos com tráfego médio e rotas do JSON
+java -Dsd.load=MEDIUM -Dsd.tlTiming=ADAPTIVE -cp bin:lib/gson-2.10.1.jar app.Main JSON_FIXED
+
+# Usar se quiser ver tráfego médio com tempos FIXOS e rotas do JSON
+java -Dsd.load=MEDIUM -Dsd.tlTiming=FIXED    -cp bin:lib/gson-2.10.1.jar app.Main JSON_FIXED
+
+# Usar se quiser ver adaptação dos semáforos quando há pouco tráfego nas rotas do JSON
+java -Dsd.load=LOW    -Dsd.tlTiming=ADAPTIVE -cp bin:lib/gson-2.10.1.jar app.Main JSON_FIXED
+
+# Usar se quiser ver o comportamento mais “calmo” com pouco tráfego e tempos FIXOS
+java -Dsd.load=LOW    -Dsd.tlTiming=FIXED    -cp bin:lib/gson-2.10.1.jar app.Main JSON_FIXED
+
+
+# =========================# =========================# =========================
+# RANDOM_ALTERNATIVE
+# =========================# =========================# =========================
+
+# Usar se quiser ver rotas escolhidas ALEATORIAMENTE com muito tráfego e semáforos adaptativos
+java -Dsd.load=HIGH   -Dsd.tlTiming=ADAPTIVE -cp bin:lib/gson-2.10.1.jar app.Main RANDOM_ALTERNATIVE
+
+ # Usar se quiser ver rotas aleatórias mas com semáforos de tempo FIXO e carga alta
+java -Dsd.load=HIGH   -Dsd.tlTiming=FIXED    -cp bin:lib/gson-2.10.1.jar app.Main RANDOM_ALTERNATIVE
+
+# Usar se quiser testar rotas aleatórias com tráfego médio e semáforos adaptativos
+java -Dsd.load=MEDIUM -Dsd.tlTiming=ADAPTIVE -cp bin:lib/gson-2.10.1.jar app.Main RANDOM_ALTERNATIVE
+
+# Usar se quiser testar rotas aleatórias com tráfego médio e tempos FIXOS
+java -Dsd.load=MEDIUM -Dsd.tlTiming=FIXED    -cp bin:lib/gson-2.10.1.jar app.Main RANDOM_ALTERNATIVE
+
+# Usar se quiser ver rotas aleatórias num cenário leve com adaptação às filas
+java -Dsd.load=LOW    -Dsd.tlTiming=ADAPTIVE -cp bin:lib/gson-2.10.1.jar app.Main RANDOM_ALTERNATIVE
+
+# Usar se quiser ver rotas aleatórias num cenário leve com semáforos FIXOS
+java -Dsd.load=LOW    -Dsd.tlTiming=FIXED    -cp bin:lib/gson-2.10.1.jar app.Main RANDOM_ALTERNATIVE
+
+
+# =========================# =========================# =========================
+# TYPE_BASED (depende do tipo de veículo)
+# =========================# =========================# =========================
+
+# Usar se quiser ver motas/carros/camiões a seguir rotas diferentes, com MUITO tráfego e semáforos adaptativos
+java -Dsd.load=HIGH   -Dsd.tlTiming=ADAPTIVE -cp bin:lib/gson-2.10.1.jar app.Main TYPE_BASED
+
+# Usar se quiser comparar isso mas com tempos FIXOS dos semáforos
+java -Dsd.load=HIGH   -Dsd.tlTiming=FIXED    -cp bin:lib/gson-2.10.1.jar app.Main TYPE_BASED
+
+# Usar se quiser analisar rotas por tipo com tráfego médio e adaptação às filas
+java -Dsd.load=MEDIUM -Dsd.tlTiming=ADAPTIVE -cp bin:lib/gson-2.10.1.jar app.Main TYPE_BASED
+
+# Usar se quiser rotas por tipo com tráfego médio e tempos FIXOS
+java -Dsd.load=MEDIUM -Dsd.tlTiming=FIXED    -cp bin:lib/gson-2.10.1.jar app.Main TYPE_BASED
+
+# Usar se quiser ver rotas por tipo num cenário leve com semáforos adaptativos
+java -Dsd.load=LOW    -Dsd.tlTiming=ADAPTIVE -cp bin:lib/gson-2.10.1.jar app.Main TYPE_BASED
+
+# Usar se quiser ver rotas por tipo num cenário leve mas com tempos FIXOS
+java -Dsd.load=LOW    -Dsd.tlTiming=FIXED    -cp bin:lib/gson-2.10.1.jar app.Main TYPE_BASED
+
+
+# =========================# =========================# =========================
+# PROBABILISTIC (34/33/33)
+# =========================# =========================# =========================
+
+# Usar se quiser testar rotas com probabilidades (34/33/33) e semáforos adaptativos com carga alta
+java -Dsd.load=HIGH   -Dsd.tlTiming=ADAPTIVE -cp bin:lib/gson-2.10.1.jar app.Main PROBABILISTIC
+
+# Usar se quiser testar as probabilidades com semáforos FIXOS e tráfego alto
+java -Dsd.load=HIGH   -Dsd.tlTiming=FIXED    -cp bin:lib/gson-2.10.1.jar app.Main PROBABILISTIC
+
+# Usar se quiser ver impacto de probabilidades com tráfego médio e semáforos adaptativos
+java -Dsd.load=MEDIUM -Dsd.tlTiming=ADAPTIVE -cp bin:lib/gson-2.10.1.jar app.Main PROBABILISTIC
+
+# Usar se quiser ver probabilidades com tráfego médio e tempos FIXOS
+java -Dsd.load=MEDIUM -Dsd.tlTiming=FIXED    -cp bin:lib/gson-2.10.1.jar app.Main PROBABILISTIC
+
+# Usar se quiser um cenário mais “soft” com probabilidades e adaptação às filas
+java -Dsd.load=LOW    -Dsd.tlTiming=ADAPTIVE -cp bin:lib/gson-2.10.1.jar app.Main PROBABILISTIC
+
+# Usar se quiser um cenário leve com probabilidades e semáforos FIXOS
+java -Dsd.load=LOW    -Dsd.tlTiming=FIXED    -cp bin:lib/gson-2.10.1.jar app.Main PROBABILISTIC
+
+
+
+# =========================# =========================# =========================
+# SHORTEST_PATH (menos nós)
+# =========================# =========================# =========================
+# Usar se quiser ver rotas pelo MENOR número de nós, com muito tráfego e semáforos adaptativos
+java -Dsd.load=HIGH   -Dsd.tlTiming=ADAPTIVE -cp bin:lib/gson-2.10.1.jar app.Main SHORTEST_PATH
+
+# Usar se quiser comparar shortest-path com tempos FIXOS sob carga alta
+java -Dsd.load=HIGH   -Dsd.tlTiming=FIXED    -cp bin:lib/gson-2.10.1.jar app.Main SHORTEST_PATH
+
+# Usar se quiser shortest-path com tráfego médio e adaptação das durações de verde
+java -Dsd.load=MEDIUM -Dsd.tlTiming=ADAPTIVE -cp bin:lib/gson-2.10.1.jar app.Main SHORTEST_PATH
+
+# Usar se quiser shortest-path com tráfego médio e semáforos FIXOS
+java -Dsd.load=MEDIUM -Dsd.tlTiming=FIXED    -cp bin:lib/gson-2.10.1.jar app.Main SHORTEST_PATH
+
+# Usar se quiser shortest-path num cenário leve com semáforos adaptativos
+java -Dsd.load=LOW    -Dsd.tlTiming=ADAPTIVE -cp bin:lib/gson-2.10.1.jar app.Main SHORTEST_PATH
+
+# Usar se quiser shortest-path num cenário leve com semáforos FIXOS
+java -Dsd.load=LOW    -Dsd.tlTiming=FIXED    -cp bin:lib/gson-2.10.1.jar app.Main SHORTEST_PATH
+
+
+# =========================
+# FASTEST_PATH (minimiza tempo)
+# =========================
+
+# Usar se quiser ver rotas calculadas para minimizar TEMPO (por tipo) com semáforos adaptativos e muita carga
+java -Dsd.load=HIGH   -Dsd.tlTiming=ADAPTIVE -cp bin:lib/gson-2.10.1.jar app.Main FASTEST_PATH
+
+# Usar se quiser fastest-path mas com tempos FIXOS de semáforo sob carga alta
+java -Dsd.load=HIGH   -Dsd.tlTiming=FIXED    -cp bin:lib/gson-2.10.1.jar app.Main FASTEST_PATH
+
+# Usar se quiser fastest-path com tráfego médio e semáforos adaptativos
+java -Dsd.load=MEDIUM -Dsd.tlTiming=ADAPTIVE -cp bin:lib/gson-2.10.1.jar app.Main FASTEST_PATH
+
+# Usar se quiser fastest-path com tráfego médio e tempos FIXOS
+java -Dsd.load=MEDIUM -Dsd.tlTiming=FIXED    -cp bin:lib/gson-2.10.1.jar app.Main FASTEST_PATH
+
+# Usar se quiser fastest-path num cenário leve com adaptação às filas
+java -Dsd.load=LOW    -Dsd.tlTiming=ADAPTIVE -cp bin:lib/gson-2.10.1.jar app.Main FASTEST_PATH
+
+# Usar se quiser fastest-path num cenário leve com semáforos FIXOS
+java -Dsd.load=LOW    -Dsd.tlTiming=FIXED    -cp bin:lib/gson-2.10.1.jar app.Main FASTEST_PATH

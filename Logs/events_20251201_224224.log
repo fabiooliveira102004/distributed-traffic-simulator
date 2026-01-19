@@ -1,0 +1,2656 @@
+==========================================
+[22:42:28.016] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+==========================================
+[22:42:28.081] Traffic Lights: 
+[TrafficLight_E2_Cr2=GREEN] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:42:28.125] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+==========================================
+[22:42:28.354] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+==========================================
+[22:42:29.108] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+==========================================
+[22:42:38.038] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+==========================================
+[22:42:38.100] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=GREEN] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:42:38.136] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+==========================================
+[22:42:39.123] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+
+==================================================================================================================
+VEHICLE 1 (MOTORBIKE) - entry=E1, arrivalTime=1,7
+==================================================================================================================
+[22:42:39.165][CREATE][id=1][type=MOTORBIKE][entry=E1]
+
+    path: E1 -> Cr1 -> Cr2 -> Cr3 -> S
+
+[22:42:39.175][GEN][FIRST_HOP] V1   (MOTORBIKE) E1 -> Cr1 path=[E1, Cr1, Cr2, Cr3, S]
+
+[22:42:39.283] QUEUE_IN  V1   (TrafficLight_E1_Cr1) | queue size: 1
+
+==========================================
+[22:42:48.045] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+[22:42:48.051] ENTER_INTERSECTION      V1   crossed E1 -> Cr1 (TrafficLight_E1_Cr1)
+
+==========================================
+[22:42:48.102] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=GREEN] 
+==========================================
+
+==========================================
+[22:42:48.141] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+==========================================
+[22:42:48.371] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+==========================================
+[22:42:49.140] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+[22:42:50.064] ARRIVE_TO_NEXT_INTERSECTION  V1   Cr1 -> Cr2 (socket)
+
+[22:42:50.149] QUEUE_IN  V1   (TrafficLight_Cr1_Cr2) | queue size: 1
+
+==========================================
+[22:42:58.106] Traffic Lights: 
+[TrafficLight_E2_Cr2=GREEN] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:42:58.151] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+==========================================
+[22:42:59.055] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+==========================================
+[22:42:59.158] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+==========================================
+[22:43:08.109] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=GREEN] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+[22:43:08.112] ENTER_INTERSECTION      V1   crossed Cr1 -> Cr2 (TrafficLight_Cr1_Cr2)
+
+==========================================
+[22:43:08.158] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+==========================================
+[22:43:08.376] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+==========================================
+[22:43:09.061] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+==========================================
+[22:43:09.165] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+[22:43:10.122] ARRIVE_TO_NEXT_INTERSECTION  V1   Cr2 -> Cr3 (socket)
+
+[22:43:10.207] QUEUE_IN  V1   (TrafficLight_Cr2_Cr3) | queue size: 1
+
+==========================================
+[22:43:18.166] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+[22:43:18.173] ENTER_INTERSECTION      V1   crossed Cr2 -> Cr3 (TrafficLight_Cr2_Cr3)
+
+==========================================
+[22:43:19.069] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+==========================================
+[22:43:19.113] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=GREEN] 
+==========================================
+
+==========================================
+[22:43:19.172] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+[22:43:20.187] ARRIVE_TO_NEXT_INTERSECTION  V1   Cr3 -> S (socket)
+
+[22:43:20.272] EXIT      V1   left the system from Cr3
+
+==========================================
+[22:43:28.386] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+==========================================
+[22:43:29.077] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+==========================================
+[22:43:29.119] Traffic Lights: 
+[TrafficLight_E2_Cr2=GREEN] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:43:29.171] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+==========================================
+[22:43:29.180] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+
+==================================================================================================================
+VEHICLE 2 (TRUCK) - entry=E2, arrivalTime=16,4
+==================================================================================================================
+[22:43:37.907][CREATE][id=2][type=TRUCK][entry=E2]
+
+    path: E2 -> Cr2 -> Cr5 -> S
+
+[22:43:37.919][GEN][FIRST_HOP] V2   (TRUCK) E2 -> Cr2 path=[E2, Cr2, Cr5, S]
+
+[22:43:37.928] QUEUE_IN  V2   (TrafficLight_E2_Cr2) | queue size: 1
+
+[22:43:37.933] ENTER_INTERSECTION      V2   crossed E2 -> Cr2 (TrafficLight_E2_Cr2)
+
+==========================================
+[22:43:39.084] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+==========================================
+[22:43:39.177] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+==========================================
+[22:43:39.185] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+[22:43:42.944] ARRIVE_TO_NEXT_INTERSECTION  V2   Cr2 -> Cr5 (socket)
+
+==========================================
+[22:43:42.954] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=GREEN] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+[22:43:43.043] QUEUE_IN  V2   (TrafficLight_Cr2_Cr5) | queue size: 1
+
+
+==================================================================================================================
+VEHICLE 3 (CAR) - entry=E3, arrivalTime=18,0
+==================================================================================================================
+[22:43:44.318][CREATE][id=3][type=CAR][entry=E3]
+
+    path: E3 -> Cr3 -> S
+
+[22:43:44.325][GEN][FIRST_HOP] V3   (CAR) E3 -> Cr3 path=[E3, Cr3, S]
+
+[22:43:44.330] QUEUE_IN  V3   (TrafficLight_E3_Cr3) | queue size: 1
+
+
+==================================================================================================================
+VEHICLE 4 (CAR) - entry=E1, arrivalTime=18,2
+==================================================================================================================
+[22:43:45.209][CREATE][id=4][type=CAR][entry=E1]
+
+    path: E1 -> Cr1 -> Cr2 -> Cr3 -> S
+
+[22:43:45.215][GEN][FIRST_HOP] V4   (CAR) E1 -> Cr1 path=[E1, Cr1, Cr2, Cr3, S]
+
+[22:43:45.226] QUEUE_IN  V4   (TrafficLight_E1_Cr1) | queue size: 1
+
+==========================================
+[22:43:48.410] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+==========================================
+[22:43:49.091] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+[22:43:49.097] ENTER_INTERSECTION      V4   crossed E1 -> Cr1 (TrafficLight_E1_Cr1)
+
+==========================================
+[22:43:49.182] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+[22:43:49.189] ENTER_INTERSECTION      V3   crossed E3 -> Cr3 (TrafficLight_E3_Cr3)
+
+==========================================
+[22:43:49.195] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+[22:43:49.212] ENTER_INTERSECTION      V2   crossed Cr2 -> Cr5 (TrafficLight_Cr2_Cr5)
+
+[22:43:52.107] ARRIVE_TO_NEXT_INTERSECTION  V4   Cr1 -> Cr2 (socket)
+
+[22:43:52.115] QUEUE_IN  V4   (TrafficLight_Cr1_Cr2) | queue size: 1
+
+[22:43:52.118] ENTER_INTERSECTION      V4   crossed Cr1 -> Cr2 (TrafficLight_Cr1_Cr2)
+
+[22:43:52.200] ARRIVE_TO_NEXT_INTERSECTION  V3   Cr3 -> S (socket)
+
+[22:43:52.214] EXIT      V3   left the system from Cr3
+
+[22:43:54.226] ARRIVE_TO_NEXT_INTERSECTION  V2   Cr5 -> S (socket)
+
+[22:43:54.247] EXIT      V2   left the system from Cr5
+
+[22:43:55.129] ARRIVE_TO_NEXT_INTERSECTION  V4   Cr2 -> Cr3 (socket)
+
+[22:43:55.135] QUEUE_IN  V4   (TrafficLight_Cr2_Cr3) | queue size: 1
+
+==========================================
+[22:43:55.137] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=GREEN] 
+==========================================
+
+
+==================================================================================================================
+VEHICLE 5 (CAR) - entry=E2, arrivalTime=21,6
+==================================================================================================================
+[22:43:58.615][CREATE][id=5][type=CAR][entry=E2]
+
+    path: E2 -> Cr2 -> Cr3 -> S
+
+[22:43:58.627][GEN][FIRST_HOP] V5   (CAR) E2 -> Cr2 path=[E2, Cr2, Cr3, S]
+
+[22:43:58.633] QUEUE_IN  V5   (TrafficLight_E2_Cr2) | queue size: 1
+
+==========================================
+[22:44:00.100] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+==========================================
+[22:44:00.193] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+[22:44:00.197] ENTER_INTERSECTION      V4   crossed Cr2 -> Cr3 (TrafficLight_Cr2_Cr3)
+
+==========================================
+[22:44:00.206] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+[22:44:03.208] ARRIVE_TO_NEXT_INTERSECTION  V4   Cr3 -> S (socket)
+
+[22:44:03.218] EXIT      V4   left the system from Cr3
+
+==========================================
+[22:44:05.148] Traffic Lights: 
+[TrafficLight_E2_Cr2=GREEN] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+[22:44:05.153] ENTER_INTERSECTION      V5   crossed E2 -> Cr2 (TrafficLight_E2_Cr2)
+
+[22:44:08.164] ARRIVE_TO_NEXT_INTERSECTION  V5   Cr2 -> Cr3 (socket)
+
+[22:44:08.172] QUEUE_IN  V5   (TrafficLight_Cr2_Cr3) | queue size: 1
+
+[22:44:08.176] ENTER_INTERSECTION      V5   crossed Cr2 -> Cr3 (TrafficLight_Cr2_Cr3)
+
+==========================================
+[22:44:08.420] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+==========================================
+[22:44:10.109] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+==========================================
+[22:44:10.215] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+[22:44:11.184] ARRIVE_TO_NEXT_INTERSECTION  V5   Cr3 -> S (socket)
+
+[22:44:11.198] EXIT      V5   left the system from Cr3
+
+==========================================
+[22:44:11.203] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+==========================================
+[22:44:16.153] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=GREEN] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:44:20.118] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+==========================================
+[22:44:20.220] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+==========================================
+[22:44:21.213] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+==========================================
+[22:44:26.158] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=GREEN] 
+==========================================
+
+==========================================
+[22:44:28.434] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+==========================================
+[22:44:30.128] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+==========================================
+[22:44:30.223] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+==========================================
+[22:44:31.222] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+==========================================
+[22:44:36.167] Traffic Lights: 
+[TrafficLight_E2_Cr2=GREEN] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:44:40.140] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+==========================================
+[22:44:40.230] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+==========================================
+[22:44:41.228] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+==========================================
+[22:44:46.178] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=GREEN] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+
+==================================================================================================================
+VEHICLE 6 (MOTORBIKE) - entry=E3, arrivalTime=33,8
+==================================================================================================================
+[22:44:47.354][CREATE][id=6][type=MOTORBIKE][entry=E3]
+
+    path: E3 -> Cr3 -> Cr2 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[22:44:47.367][GEN][FIRST_HOP] V6   (MOTORBIKE) E3 -> Cr3 path=[E3, Cr3, Cr2, Cr1, Cr4, Cr5, S]
+
+[22:44:47.384] QUEUE_IN  V6   (TrafficLight_E3_Cr3) | queue size: 1
+
+==========================================
+[22:44:48.440] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+==========================================
+[22:44:50.149] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+==========================================
+[22:44:50.239] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+==========================================
+[22:44:51.237] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+[22:44:51.243] ENTER_INTERSECTION      V6   crossed E3 -> Cr3 (TrafficLight_E3_Cr3)
+
+[22:44:53.254] ARRIVE_TO_NEXT_INTERSECTION  V6   Cr3 -> Cr2 (socket)
+
+[22:44:53.262] QUEUE_IN  V6   (TrafficLight_Cr3_Cr2) | queue size: 1
+
+==========================================
+[22:44:56.186] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=GREEN] 
+==========================================
+
+[22:44:56.190] ENTER_INTERSECTION      V6   crossed Cr3 -> Cr2 (TrafficLight_Cr3_Cr2)
+
+[22:44:58.193] ARRIVE_TO_NEXT_INTERSECTION  V6   Cr2 -> Cr1 (socket)
+
+[22:44:58.199] QUEUE_IN  V6   (TrafficLight_Cr2_Cr1) | queue size: 1
+
+==========================================
+[22:45:00.160] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+[22:45:00.165] ENTER_INTERSECTION      V6   crossed Cr2 -> Cr1 (TrafficLight_Cr2_Cr1)
+
+==========================================
+[22:45:00.248] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+[22:45:02.173] ARRIVE_TO_NEXT_INTERSECTION  V6   Cr1 -> Cr4 (socket)
+
+==========================================
+[22:45:02.247] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+[22:45:02.262] QUEUE_IN  V6   (TrafficLight_Cr1_Cr4) | queue size: 1
+
+==========================================
+[22:45:07.196] Traffic Lights: 
+[TrafficLight_E2_Cr2=GREEN] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:45:08.449] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+[22:45:08.454] ENTER_INTERSECTION      V6   crossed Cr1 -> Cr4 (TrafficLight_Cr1_Cr4)
+
+
+==================================================================================================================
+VEHICLE 7 (CAR) - entry=E1, arrivalTime=39,2
+==================================================================================================================
+[22:45:09.289][CREATE][id=7][type=CAR][entry=E1]
+
+    path: E1 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[22:45:09.299][GEN][FIRST_HOP] V7   (CAR) E1 -> Cr1 path=[E1, Cr1, Cr4, Cr5, S]
+
+[22:45:09.307] QUEUE_IN  V7   (TrafficLight_E1_Cr1) | queue size: 1
+
+==========================================
+[22:45:10.255] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+[22:45:10.469] ARRIVE_TO_NEXT_INTERSECTION  V6   Cr4 -> Cr5 (socket)
+
+[22:45:10.489] QUEUE_IN  V6   (TrafficLight_Cr4_Cr5) | queue size: 1
+
+==========================================
+[22:45:11.165] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+[22:45:11.167] ENTER_INTERSECTION      V7   crossed E1 -> Cr1 (TrafficLight_E1_Cr1)
+
+==========================================
+[22:45:12.254] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+
+==================================================================================================================
+VEHICLE 8 (CAR) - entry=E2, arrivalTime=40,3
+==================================================================================================================
+[22:45:13.625][CREATE][id=8][type=CAR][entry=E2]
+
+    path: E2 -> Cr2 -> Cr5 -> S
+
+[22:45:13.630][GEN][FIRST_HOP] V8   (CAR) E2 -> Cr2 path=[E2, Cr2, Cr5, S]
+
+[22:45:13.636] QUEUE_IN  V8   (TrafficLight_E2_Cr2) | queue size: 1
+
+[22:45:13.638] ENTER_INTERSECTION      V8   crossed E2 -> Cr2 (TrafficLight_E2_Cr2)
+
+[22:45:14.178] ARRIVE_TO_NEXT_INTERSECTION  V7   Cr1 -> Cr4 (socket)
+
+[22:45:14.184] QUEUE_IN  V7   (TrafficLight_Cr1_Cr4) | queue size: 1
+
+[22:45:14.186] ENTER_INTERSECTION      V7   crossed Cr1 -> Cr4 (TrafficLight_Cr1_Cr4)
+
+[22:45:16.648] ARRIVE_TO_NEXT_INTERSECTION  V8   Cr2 -> Cr5 (socket)
+
+[22:45:16.652] QUEUE_IN  V8   (TrafficLight_Cr2_Cr5) | queue size: 1
+
+[22:45:16.656] ENTER_INTERSECTION      V8   crossed Cr2 -> Cr5 (TrafficLight_Cr2_Cr5)
+
+==========================================
+[22:45:17.197] ARRIVE_TO_NEXT_INTERSECTION  V7   Cr4 -> Cr5 (socket)
+[22:45:17.200] Traffic Lights: 
+
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=GREEN] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+[22:45:17.204] QUEUE_IN  V7   (TrafficLight_Cr4_Cr5) | queue size: 2
+
+[22:45:19.663] ARRIVE_TO_NEXT_INTERSECTION  V8   Cr5 -> S (socket)
+
+[22:45:19.692] EXIT      V8   left the system from Cr5
+
+==========================================
+[22:45:20.263] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+[22:45:20.266] ENTER_INTERSECTION      V6   crossed Cr4 -> Cr5 (TrafficLight_Cr4_Cr5)
+
+==========================================
+[22:45:22.169] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+==========================================
+[22:45:22.261] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+[22:45:22.274] ARRIVE_TO_NEXT_INTERSECTION  V6   Cr5 -> S (socket)
+
+[22:45:22.276] ENTER_INTERSECTION      V7   crossed Cr4 -> Cr5 (TrafficLight_Cr4_Cr5)
+
+[22:45:22.281] EXIT      V6   left the system from Cr5
+
+[22:45:25.286] ARRIVE_TO_NEXT_INTERSECTION  V7   Cr5 -> S (socket)
+
+[22:45:25.294] EXIT      V7   left the system from Cr5
+
+==========================================
+[22:45:27.208] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=GREEN] 
+==========================================
+
+==========================================
+[22:45:29.453] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+
+==================================================================================================================
+VEHICLE 9 (CAR) - entry=E3, arrivalTime=44,3
+==================================================================================================================
+[22:45:29.593][CREATE][id=9][type=CAR][entry=E3]
+
+    path: E3 -> Cr3 -> S
+
+[22:45:29.603][GEN][FIRST_HOP] V9   (CAR) E3 -> Cr3 path=[E3, Cr3, S]
+
+[22:45:29.610] QUEUE_IN  V9   (TrafficLight_E3_Cr3) | queue size: 1
+
+==========================================
+[22:45:32.178] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+==========================================
+[22:45:32.268] Traffic Lights: 
+==========================================
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+[22:45:32.269] Traffic Lights: 
+==========================================
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+
+[22:45:32.276] ENTER_INTERSECTION      V9   crossed E3 -> Cr3 (TrafficLight_E3_Cr3)
+
+[22:45:35.284] ARRIVE_TO_NEXT_INTERSECTION  V9   Cr3 -> S (socket)
+
+[22:45:35.302] EXIT      V9   left the system from Cr3
+
+==========================================
+[22:45:37.215] Traffic Lights: 
+[TrafficLight_E2_Cr2=GREEN] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:45:42.190] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+==========================================
+[22:45:42.280] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+==========================================
+[22:45:43.280] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+==========================================
+[22:45:47.227] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=GREEN] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:45:49.466] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+==========================================
+[22:45:52.200] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+==========================================
+[22:45:52.287] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+==========================================
+[22:45:53.287] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+==========================================
+[22:45:57.231] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=GREEN] 
+==========================================
+
+==========================================
+[22:46:02.204] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+==========================================
+[22:46:02.293] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+==========================================
+[22:46:03.293] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+==========================================
+[22:46:07.238] Traffic Lights: 
+[TrafficLight_E2_Cr2=GREEN] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:46:09.474] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+
+==================================================================================================================
+VEHICLE 10 (MOTORBIKE) - entry=E1, arrivalTime=54,3
+==================================================================================================================
+[22:46:09.592][CREATE][id=10][type=MOTORBIKE][entry=E1]
+
+    path: E1 -> Cr1 -> Cr2 -> Cr5 -> S
+
+[22:46:09.603][GEN][FIRST_HOP] V10  (MOTORBIKE) E1 -> Cr1 path=[E1, Cr1, Cr2, Cr5, S]
+
+[22:46:09.611] QUEUE_IN  V10  (TrafficLight_E1_Cr1) | queue size: 1
+
+==========================================
+[22:46:12.212] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+[22:46:12.219] ENTER_INTERSECTION      V10  crossed E1 -> Cr1 (TrafficLight_E1_Cr1)
+
+==========================================
+[22:46:12.302] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+==========================================
+[22:46:13.299] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+[22:46:14.229] ARRIVE_TO_NEXT_INTERSECTION  V10  Cr1 -> Cr2 (socket)
+
+[22:46:14.239] QUEUE_IN  V10  (TrafficLight_Cr1_Cr2) | queue size: 1
+
+==========================================
+[22:46:17.240] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=GREEN] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+[22:46:17.243] ENTER_INTERSECTION      V10  crossed Cr1 -> Cr2 (TrafficLight_Cr1_Cr2)
+
+[22:46:19.247] ARRIVE_TO_NEXT_INTERSECTION  V10  Cr2 -> Cr5 (socket)
+
+[22:46:19.254] QUEUE_IN  V10  (TrafficLight_Cr2_Cr5) | queue size: 1
+
+[22:46:19.260] ENTER_INTERSECTION      V10  crossed Cr2 -> Cr5 (TrafficLight_Cr2_Cr5)
+
+[22:46:21.267] ARRIVE_TO_NEXT_INTERSECTION  V10  Cr5 -> S (socket)
+
+[22:46:21.286] EXIT      V10  left the system from Cr5
+
+==========================================
+[22:46:22.308] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+==========================================
+[22:46:23.220] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+==========================================
+[22:46:23.306] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+==========================================
+[22:46:28.245] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=GREEN] 
+==========================================
+
+==========================================
+[22:46:29.480] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+==========================================
+[22:46:32.316] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+==========================================
+[22:46:33.229] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+==========================================
+[22:46:33.313] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+==========================================
+[22:46:38.255] Traffic Lights: 
+[TrafficLight_E2_Cr2=GREEN] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:46:42.326] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+==========================================
+[22:46:43.237] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+==========================================
+[22:46:43.321] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+==========================================
+[22:46:48.265] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=GREEN] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+
+==================================================================================================================
+VEHICLE 11 (CAR) - entry=E2, arrivalTime=64,0
+==================================================================================================================
+[22:46:48.594][CREATE][id=11][type=CAR][entry=E2]
+
+    path: E2 -> Cr2 -> Cr3 -> S
+
+[22:46:48.599][GEN][FIRST_HOP] V11  (CAR) E2 -> Cr2 path=[E2, Cr2, Cr3, S]
+
+[22:46:48.619] QUEUE_IN  V11  (TrafficLight_E2_Cr2) | queue size: 1
+
+==========================================
+[22:46:49.486] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+==========================================
+[22:46:52.331] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+==========================================
+[22:46:53.243] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+==========================================
+[22:46:53.327] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+==========================================
+[22:46:58.275] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=GREEN] 
+==========================================
+
+==========================================
+[22:47:02.337] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+==========================================
+[22:47:03.245] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+==========================================
+[22:47:03.346] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+==========================================
+[22:47:08.290] Traffic Lights: 
+[TrafficLight_E2_Cr2=GREEN] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+[22:47:08.355] ENTER_INTERSECTION      V11  crossed E2 -> Cr2 (TrafficLight_E2_Cr2)
+
+==========================================
+[22:47:09.496] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+[22:47:11.364] ARRIVE_TO_NEXT_INTERSECTION  V11  Cr2 -> Cr3 (socket)
+
+[22:47:11.377] QUEUE_IN  V11  (TrafficLight_Cr2_Cr3) | queue size: 1
+
+[22:47:11.380] ENTER_INTERSECTION      V11  crossed Cr2 -> Cr3 (TrafficLight_Cr2_Cr3)
+
+==========================================
+[22:47:12.346] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+==========================================
+[22:47:13.258] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+
+==================================================================================================================
+VEHICLE 12 (CAR) - entry=E3, arrivalTime=70,3
+==================================================================================================================
+[22:47:13.497][CREATE][id=12][type=CAR][entry=E3]
+
+    path: E3 -> Cr3 -> Cr2 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[22:47:13.503][GEN][FIRST_HOP] V12  (CAR) E3 -> Cr3 path=[E3, Cr3, Cr2, Cr1, Cr4, Cr5, S]
+
+[22:47:13.509] QUEUE_IN  V12  (TrafficLight_E3_Cr3) | queue size: 1
+
+[22:47:14.392] ARRIVE_TO_NEXT_INTERSECTION  V11  Cr3 -> S (socket)
+
+==========================================
+[22:47:14.398] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+[22:47:14.401] ENTER_INTERSECTION      V12  crossed E3 -> Cr3 (TrafficLight_E3_Cr3)
+
+[22:47:14.415] EXIT      V11  left the system from Cr3
+
+[22:47:17.410] ARRIVE_TO_NEXT_INTERSECTION  V12  Cr3 -> Cr2 (socket)
+
+[22:47:17.421] QUEUE_IN  V12  (TrafficLight_Cr3_Cr2) | queue size: 1
+
+==========================================
+[22:47:19.356] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=GREEN] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:47:22.352] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+==========================================
+[22:47:23.265] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+==========================================
+[22:47:25.401] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+==========================================
+[22:47:29.364] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=GREEN] 
+==========================================
+
+[22:47:29.367] ENTER_INTERSECTION      V12  crossed Cr3 -> Cr2 (TrafficLight_Cr3_Cr2)
+
+==========================================
+[22:47:29.505] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+==========================================
+[22:47:32.361] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+[22:47:32.376] ARRIVE_TO_NEXT_INTERSECTION  V12  Cr2 -> Cr1 (socket)
+
+[22:47:32.382] QUEUE_IN  V12  (TrafficLight_Cr2_Cr1) | queue size: 1
+
+[22:47:32.383] ENTER_INTERSECTION      V12  crossed Cr2 -> Cr1 (TrafficLight_Cr2_Cr1)
+
+[22:47:35.395] ARRIVE_TO_NEXT_INTERSECTION  V12  Cr1 -> Cr4 (socket)
+
+==========================================
+[22:47:35.398] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+[22:47:35.402] QUEUE_IN  V12  (TrafficLight_Cr1_Cr4) | queue size: 1
+[22:47:35.402] ENTER_INTERSECTION      V12  crossed Cr1 -> Cr4 (TrafficLight_Cr1_Cr4)
+
+
+==========================================
+[22:47:35.407] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+[22:47:38.416] ARRIVE_TO_NEXT_INTERSECTION  V12  Cr4 -> Cr5 (socket)
+
+[22:47:38.420] QUEUE_IN  V12  (TrafficLight_Cr4_Cr5) | queue size: 1
+
+==========================================
+[22:47:40.368] Traffic Lights: 
+[TrafficLight_E2_Cr2=GREEN] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:47:42.370] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+[22:47:42.374] ENTER_INTERSECTION      V12  crossed Cr4 -> Cr5 (TrafficLight_Cr4_Cr5)
+
+[22:47:45.385] ARRIVE_TO_NEXT_INTERSECTION  V12  Cr5 -> S (socket)
+
+[22:47:45.398] EXIT      V12  left the system from Cr5
+
+==========================================
+[22:47:45.404] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+==========================================
+[22:47:45.417] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+==========================================
+[22:47:49.516] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+==========================================
+[22:47:50.385] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=GREEN] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:47:53.376] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+==========================================
+[22:47:55.413] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+==========================================
+[22:47:55.433] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+==========================================
+[22:48:00.395] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=GREEN] 
+==========================================
+
+==========================================
+[22:48:03.385] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+==========================================
+[22:48:05.419] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+==========================================
+[22:48:05.438] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+
+==================================================================================================================
+VEHICLE 13 (CAR) - entry=E1, arrivalTime=84,2
+==================================================================================================================
+[22:48:09.238][CREATE][id=13][type=CAR][entry=E1]
+
+    path: E1 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[22:48:09.242][GEN][FIRST_HOP] V13  (CAR) E1 -> Cr1 path=[E1, Cr1, Cr4, Cr5, S]
+
+[22:48:09.254] QUEUE_IN  V13  (TrafficLight_E1_Cr1) | queue size: 1
+
+==========================================
+[22:48:09.526] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+==========================================
+[22:48:10.400] Traffic Lights: 
+[TrafficLight_E2_Cr2=GREEN] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:48:13.391] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+==========================================
+[22:48:15.423] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+[22:48:15.425] ENTER_INTERSECTION      V13  crossed E1 -> Cr1 (TrafficLight_E1_Cr1)
+
+==========================================
+[22:48:15.448] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+[22:48:18.432] ARRIVE_TO_NEXT_INTERSECTION  V13  Cr1 -> Cr4 (socket)
+
+[22:48:18.439] QUEUE_IN  V13  (TrafficLight_Cr1_Cr4) | queue size: 1
+
+[22:48:18.448] ENTER_INTERSECTION      V13  crossed Cr1 -> Cr4 (TrafficLight_Cr1_Cr4)
+
+==========================================
+[22:48:20.409] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=GREEN] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+[22:48:21.459] ARRIVE_TO_NEXT_INTERSECTION  V13  Cr4 -> Cr5 (socket)
+
+[22:48:21.464] QUEUE_IN  V13  (TrafficLight_Cr4_Cr5) | queue size: 1
+
+==========================================
+[22:48:23.398] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+[22:48:23.402] ENTER_INTERSECTION      V13  crossed Cr4 -> Cr5 (TrafficLight_Cr4_Cr5)
+
+==========================================
+[22:48:25.461] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+[22:48:26.409] ARRIVE_TO_NEXT_INTERSECTION  V13  Cr5 -> S (socket)
+
+[22:48:26.429] EXIT      V13  left the system from Cr5
+
+==========================================
+[22:48:26.428] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+
+==================================================================================================================
+VEHICLE 14 (CAR) - entry=E2, arrivalTime=88,8
+==================================================================================================================
+[22:48:27.884][CREATE][id=14][type=CAR][entry=E2]
+
+    path: E2 -> Cr2 -> Cr5 -> S
+
+[22:48:27.895][GEN][FIRST_HOP] V14  (CAR) E2 -> Cr2 path=[E2, Cr2, Cr5, S]
+
+[22:48:27.906] QUEUE_IN  V14  (TrafficLight_E2_Cr2) | queue size: 1
+
+==========================================
+[22:48:30.421] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=GREEN] 
+==========================================
+
+==========================================
+[22:48:31.465] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+==========================================
+[22:48:34.406] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+==========================================
+[22:48:35.467] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+==========================================
+[22:48:36.438] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+==========================================
+[22:48:40.425] Traffic Lights: 
+[TrafficLight_E2_Cr2=GREEN] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+[22:48:40.428] ENTER_INTERSECTION      V14  crossed E2 -> Cr2 (TrafficLight_E2_Cr2)
+
+[22:48:43.442] ARRIVE_TO_NEXT_INTERSECTION  V14  Cr2 -> Cr5 (socket)
+
+[22:48:43.448] QUEUE_IN  V14  (TrafficLight_Cr2_Cr5) | queue size: 1
+
+[22:48:43.451] ENTER_INTERSECTION      V14  crossed Cr2 -> Cr5 (TrafficLight_Cr2_Cr5)
+
+==========================================
+[22:48:45.470] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+==========================================
+[22:48:46.444] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+[22:48:46.459] ARRIVE_TO_NEXT_INTERSECTION  V14  Cr5 -> S (socket)
+
+==========================================
+[22:48:46.463] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+[22:48:46.473] EXIT      V14  left the system from Cr5
+
+==========================================
+[22:48:51.430] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=GREEN] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:48:51.478] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+==========================================
+[22:48:55.474] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+==========================================
+[22:48:56.454] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+==========================================
+[22:48:56.467] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+
+==================================================================================================================
+VEHICLE 15 (MOTORBIKE) - entry=E3, arrivalTime=96,5
+==================================================================================================================
+[22:48:58.391][CREATE][id=15][type=MOTORBIKE][entry=E3]
+
+    path: E3 -> Cr3 -> Cr2 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[22:48:58.417][GEN][FIRST_HOP] V15  (MOTORBIKE) E3 -> Cr3 path=[E3, Cr3, Cr2, Cr1, Cr4, Cr5, S]
+
+[22:48:58.422] QUEUE_IN  V15  (TrafficLight_E3_Cr3) | queue size: 1
+
+[22:48:58.427] ENTER_INTERSECTION      V15  crossed E3 -> Cr3 (TrafficLight_E3_Cr3)
+
+[22:49:00.436] ARRIVE_TO_NEXT_INTERSECTION  V15  Cr3 -> Cr2 (socket)
+
+[22:49:00.441] QUEUE_IN  V15  (TrafficLight_Cr3_Cr2) | queue size: 1
+
+==========================================
+[22:49:01.439] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=GREEN] 
+==========================================
+
+[22:49:01.443] ENTER_INTERSECTION      V15  crossed Cr3 -> Cr2 (TrafficLight_Cr3_Cr2)
+
+[22:49:03.450] ARRIVE_TO_NEXT_INTERSECTION  V15  Cr2 -> Cr1 (socket)
+
+[22:49:03.456] QUEUE_IN  V15  (TrafficLight_Cr2_Cr1) | queue size: 1
+
+==========================================
+[22:49:05.480] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+==========================================
+[22:49:06.459] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+[22:49:06.464] ENTER_INTERSECTION      V15  crossed Cr2 -> Cr1 (TrafficLight_Cr2_Cr1)
+
+==========================================
+[22:49:06.471] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+[22:49:08.472] ARRIVE_TO_NEXT_INTERSECTION  V15  Cr1 -> Cr4 (socket)
+
+[22:49:08.479] QUEUE_IN  V15  (TrafficLight_Cr1_Cr4) | queue size: 1
+
+==========================================
+[22:49:11.488] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+[22:49:11.491] ENTER_INTERSECTION      V15  crossed Cr1 -> Cr4 (TrafficLight_Cr1_Cr4)
+
+==========================================
+[22:49:12.444] Traffic Lights: 
+[TrafficLight_E2_Cr2=GREEN] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+[22:49:13.499] ARRIVE_TO_NEXT_INTERSECTION  V15  Cr4 -> Cr5 (socket)
+
+[22:49:13.504] QUEUE_IN  V15  (TrafficLight_Cr4_Cr5) | queue size: 1
+
+[22:49:13.510] ENTER_INTERSECTION      V15  crossed Cr4 -> Cr5 (TrafficLight_Cr4_Cr5)
+
+==========================================
+[22:49:15.492] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+[22:49:15.519] ARRIVE_TO_NEXT_INTERSECTION  V15  Cr5 -> S (socket)
+
+[22:49:15.526] EXIT      V15  left the system from Cr5
+
+==========================================
+[22:49:16.475] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+==========================================
+[22:49:17.467] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+==========================================
+[22:49:22.452] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=GREEN] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:49:25.504] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+==========================================
+[22:49:26.485] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+==========================================
+[22:49:27.476] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+==========================================
+[22:49:32.455] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=GREEN] 
+==========================================
+
+==========================================
+[22:49:32.495] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+==========================================
+[22:49:35.513] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+==========================================
+[22:49:36.503] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+==========================================
+[22:49:37.487] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+==========================================
+[22:49:42.466] Traffic Lights: 
+[TrafficLight_E2_Cr2=GREEN] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:49:45.521] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+==========================================
+[22:49:46.507] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+==========================================
+[22:49:47.494] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+
+==================================================================================================================
+VEHICLE 16 (CAR) - entry=E1, arrivalTime=109,1
+==================================================================================================================
+[22:49:48.774][CREATE][id=16][type=CAR][entry=E1]
+
+    path: E1 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[22:49:48.781][GEN][FIRST_HOP] V16  (CAR) E1 -> Cr1 path=[E1, Cr1, Cr4, Cr5, S]
+
+[22:49:48.787] QUEUE_IN  V16  (TrafficLight_E1_Cr1) | queue size: 1
+
+==========================================
+[22:49:52.474] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=GREEN] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:49:52.513] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+==========================================
+[22:49:55.528] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+==========================================
+[22:49:56.555] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+==========================================
+[22:49:57.499] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+[22:49:57.502] ENTER_INTERSECTION      V16  crossed E1 -> Cr1 (TrafficLight_E1_Cr1)
+
+[22:50:00.530] ARRIVE_TO_NEXT_INTERSECTION  V16  Cr1 -> Cr4 (socket)
+
+[22:50:00.536] QUEUE_IN  V16  (TrafficLight_Cr1_Cr4) | queue size: 1
+
+[22:50:00.538] ENTER_INTERSECTION      V16  crossed Cr1 -> Cr4 (TrafficLight_Cr1_Cr4)
+
+==========================================
+[22:50:02.485] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=GREEN] 
+==========================================
+
+[22:50:03.546] ARRIVE_TO_NEXT_INTERSECTION  V16  Cr4 -> Cr5 (socket)
+
+[22:50:03.556] QUEUE_IN  V16  (TrafficLight_Cr4_Cr5) | queue size: 1
+
+==========================================
+[22:50:05.536] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+==========================================
+[22:50:06.597] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+[22:50:06.600] ENTER_INTERSECTION      V16  crossed Cr4 -> Cr5 (TrafficLight_Cr4_Cr5)
+
+==========================================
+[22:50:08.506] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+[22:50:09.610] ARRIVE_TO_NEXT_INTERSECTION  V16  Cr5 -> S (socket)
+
+[22:50:09.642] EXIT      V16  left the system from Cr5
+
+==========================================
+[22:50:12.489] Traffic Lights: 
+[TrafficLight_E2_Cr2=GREEN] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:50:13.557] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+==========================================
+[22:50:15.542] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+==========================================
+[22:50:17.603] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+==========================================
+[22:50:18.510] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+==========================================
+[22:50:22.494] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=GREEN] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:50:25.545] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+==========================================
+[22:50:27.608] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+==========================================
+[22:50:28.514] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+==========================================
+[22:50:32.498] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=GREEN] 
+==========================================
+
+==========================================
+[22:50:33.572] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+==========================================
+[22:50:35.553] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+
+==================================================================================================================
+VEHICLE 17 (CAR) - entry=E2, arrivalTime=120,8
+==================================================================================================================
+[22:50:35.813][CREATE][id=17][type=CAR][entry=E2]
+
+    path: E2 -> Cr2 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[22:50:35.817][GEN][FIRST_HOP] V17  (CAR) E2 -> Cr2 path=[E2, Cr2, Cr1, Cr4, Cr5, S]
+
+[22:50:35.827] QUEUE_IN  V17  (TrafficLight_E2_Cr2) | queue size: 1
+
+==========================================
+[22:50:37.614] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+==========================================
+[22:50:38.517] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+==========================================
+[22:50:42.504] Traffic Lights: 
+[TrafficLight_E2_Cr2=GREEN] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+[22:50:42.507] ENTER_INTERSECTION      V17  crossed E2 -> Cr2 (TrafficLight_E2_Cr2)
+
+[22:50:45.520] ARRIVE_TO_NEXT_INTERSECTION  V17  Cr2 -> Cr1 (socket)
+
+[22:50:45.526] QUEUE_IN  V17  (TrafficLight_Cr2_Cr1) | queue size: 1
+
+==========================================
+[22:50:45.558] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+==========================================
+[22:50:47.618] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+==========================================
+[22:50:48.527] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+[22:50:48.529] ENTER_INTERSECTION      V17  crossed Cr2 -> Cr1 (TrafficLight_Cr2_Cr1)
+
+[22:50:51.537] ARRIVE_TO_NEXT_INTERSECTION  V17  Cr1 -> Cr4 (socket)
+
+[22:50:51.541] QUEUE_IN  V17  (TrafficLight_Cr1_Cr4) | queue size: 1
+
+==========================================
+[22:50:53.507] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=GREEN] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:50:53.578] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+[22:50:53.579] ENTER_INTERSECTION      V17  crossed Cr1 -> Cr4 (TrafficLight_Cr1_Cr4)
+
+==========================================
+[22:50:55.567] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+[22:50:56.601] ARRIVE_TO_NEXT_INTERSECTION  V17  Cr4 -> Cr5 (socket)
+
+[22:50:56.668] QUEUE_IN  V17  (TrafficLight_Cr4_Cr5) | queue size: 1
+
+[22:50:56.684] ENTER_INTERSECTION      V17  crossed Cr4 -> Cr5 (TrafficLight_Cr4_Cr5)
+
+==========================================
+[22:50:59.533] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+[22:50:59.705] ARRIVE_TO_NEXT_INTERSECTION  V17  Cr5 -> S (socket)
+
+==========================================
+[22:50:59.711] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+[22:50:59.737] EXIT      V17  left the system from Cr5
+
+==========================================
+[22:51:03.510] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=GREEN] 
+==========================================
+
+
+==================================================================================================================
+VEHICLE 18 (CAR) - entry=E3, arrivalTime=127,9
+==================================================================================================================
+[22:51:04.014][CREATE][id=18][type=CAR][entry=E3]
+
+    path: E3 -> Cr3 -> S
+
+[22:51:04.017][GEN][FIRST_HOP] V18  (CAR) E3 -> Cr3 path=[E3, Cr3, S]
+
+[22:51:04.020] QUEUE_IN  V18  (TrafficLight_E3_Cr3) | queue size: 1
+
+[22:51:04.025] ENTER_INTERSECTION      V18  crossed E3 -> Cr3 (TrafficLight_E3_Cr3)
+
+[22:51:07.035] ARRIVE_TO_NEXT_INTERSECTION  V18  Cr3 -> S (socket)
+
+==========================================
+[22:51:07.037] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+[22:51:07.045] EXIT      V18  left the system from Cr3
+
+==========================================
+[22:51:09.538] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+==========================================
+[22:51:09.714] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+==========================================
+[22:51:13.516] Traffic Lights: 
+[TrafficLight_E2_Cr2=GREEN] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:51:14.584] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+==========================================
+[22:51:17.043] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+==========================================
+[22:51:19.547] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+==========================================
+[22:51:19.720] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+==========================================
+[22:51:23.521] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=GREEN] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:51:27.047] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+==========================================
+[22:51:29.555] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+==========================================
+[22:51:29.723] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+==========================================
+[22:51:33.531] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=GREEN] 
+==========================================
+
+==========================================
+[22:51:34.596] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+==========================================
+[22:51:37.055] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+==========================================
+[22:51:39.564] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+==========================================
+[22:51:39.730] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+==========================================
+[22:51:43.536] Traffic Lights: 
+[TrafficLight_E2_Cr2=GREEN] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:51:47.063] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+==========================================
+[22:51:49.580] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+==========================================
+[22:51:49.734] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+
+==================================================================================================================
+VEHICLE 19 (CAR) - entry=E1, arrivalTime=139,8
+==================================================================================================================
+[22:51:51.648][CREATE][id=19][type=CAR][entry=E1]
+
+    path: E1 -> Cr1 -> Cr2 -> Cr5 -> S
+
+[22:51:51.654][GEN][FIRST_HOP] V19  (CAR) E1 -> Cr1 path=[E1, Cr1, Cr2, Cr5, S]
+
+[22:51:51.658] QUEUE_IN  V19  (TrafficLight_E1_Cr1) | queue size: 1
+
+==========================================
+[22:51:53.544] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=GREEN] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+
+==================================================================================================================
+VEHICLE 20 (CAR) - entry=E2, arrivalTime=140,3
+==================================================================================================================
+[22:51:53.897][CREATE][id=20][type=CAR][entry=E2]
+
+    path: E2 -> Cr2 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[22:51:53.899][GEN][FIRST_HOP] V20  (CAR) E2 -> Cr2 path=[E2, Cr2, Cr1, Cr4, Cr5, S]
+
+[22:51:53.903] QUEUE_IN  V20  (TrafficLight_E2_Cr2) | queue size: 1
+
+==========================================
+[22:51:54.611] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+
+==================================================================================================================
+VEHICLE 21 (CAR) - entry=E3, arrivalTime=140,7
+==================================================================================================================
+[22:51:55.466][CREATE][id=21][type=CAR][entry=E3]
+
+    path: E3 -> Cr3 -> S
+
+[22:51:55.468][GEN][FIRST_HOP] V21  (CAR) E3 -> Cr3 path=[E3, Cr3, S]
+
+[22:51:55.473] QUEUE_IN  V21  (TrafficLight_E3_Cr3) | queue size: 1
+
+==========================================
+[22:51:57.073] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+[22:51:57.075] ENTER_INTERSECTION      V21  crossed E3 -> Cr3 (TrafficLight_E3_Cr3)
+
+==========================================
+[22:51:59.584] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+[22:51:59.589] ENTER_INTERSECTION      V19  crossed E1 -> Cr1 (TrafficLight_E1_Cr1)
+
+==========================================
+[22:51:59.741] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+[22:52:00.080] ARRIVE_TO_NEXT_INTERSECTION  V21  Cr3 -> S (socket)
+
+[22:52:00.100] EXIT      V21  left the system from Cr3
+
+[22:52:02.596] ARRIVE_TO_NEXT_INTERSECTION  V19  Cr1 -> Cr2 (socket)
+
+[22:52:02.601] QUEUE_IN  V19  (TrafficLight_Cr1_Cr2) | queue size: 1
+
+[22:52:02.602] ENTER_INTERSECTION      V19  crossed Cr1 -> Cr2 (TrafficLight_Cr1_Cr2)
+
+[22:52:05.606] ARRIVE_TO_NEXT_INTERSECTION  V19  Cr2 -> Cr5 (socket)
+
+==========================================
+[22:52:05.611] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=GREEN] 
+==========================================
+
+[22:52:05.617] QUEUE_IN  V19  (TrafficLight_Cr2_Cr5) | queue size: 1
+
+[22:52:05.621] ENTER_INTERSECTION      V19  crossed Cr2 -> Cr5 (TrafficLight_Cr2_Cr5)
+
+==========================================
+[22:52:08.078] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+[22:52:08.632] ARRIVE_TO_NEXT_INTERSECTION  V19  Cr5 -> S (socket)
+
+[22:52:08.643] EXIT      V19  left the system from Cr5
+
+==========================================
+[22:52:09.745] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+==========================================
+[22:52:10.594] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+
+==================================================================================================================
+VEHICLE 22 (MOTORBIKE) - entry=E1, arrivalTime=145,2
+==================================================================================================================
+[22:52:13.389][CREATE][id=22][type=MOTORBIKE][entry=E1]
+
+    path: E1 -> Cr1 -> Cr2 -> Cr5 -> S
+
+[22:52:13.394][GEN][FIRST_HOP] V22  (MOTORBIKE) E1 -> Cr1 path=[E1, Cr1, Cr2, Cr5, S]
+
+[22:52:13.396] QUEUE_IN  V22  (TrafficLight_E1_Cr1) | queue size: 1
+
+==========================================
+[22:52:14.621] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+
+==================================================================================================================
+VEHICLE 23 (CAR) - entry=E2, arrivalTime=145,7
+==================================================================================================================
+[22:52:15.412][CREATE][id=23][type=CAR][entry=E2]
+
+    path: E2 -> Cr2 -> Cr3 -> S
+
+[22:52:15.416][GEN][FIRST_HOP] V23  (CAR) E2 -> Cr2 path=[E2, Cr2, Cr3, S]
+
+[22:52:15.422] QUEUE_IN  V23  (TrafficLight_E2_Cr2) | queue size: 2
+
+==========================================
+[22:52:15.614] Traffic Lights: 
+[TrafficLight_E2_Cr2=GREEN] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+[22:52:15.615] ENTER_INTERSECTION      V20  crossed E2 -> Cr2 (TrafficLight_E2_Cr2)
+
+==========================================
+[22:52:18.084] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+[22:52:18.621] ARRIVE_TO_NEXT_INTERSECTION  V20  Cr2 -> Cr1 (socket)
+
+[22:52:18.623] ENTER_INTERSECTION      V23  crossed E2 -> Cr2 (TrafficLight_E2_Cr2)
+
+[22:52:18.625] QUEUE_IN  V20  (TrafficLight_Cr2_Cr1) | queue size: 1
+
+[22:52:18.630] ENTER_INTERSECTION      V20  crossed Cr2 -> Cr1 (TrafficLight_Cr2_Cr1)
+
+==========================================
+[22:52:19.751] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+[22:52:21.634] ARRIVE_TO_NEXT_INTERSECTION  V23  Cr2 -> Cr3 (socket)
+
+[22:52:21.641] ARRIVE_TO_NEXT_INTERSECTION  V20  Cr1 -> Cr4 (socket)
+
+[22:52:21.642] QUEUE_IN  V23  (TrafficLight_Cr2_Cr3) | queue size: 1
+
+==========================================
+[22:52:21.645] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+[22:52:21.647] ENTER_INTERSECTION      V22  crossed E1 -> Cr1 (TrafficLight_E1_Cr1)
+
+[22:52:21.647] QUEUE_IN  V20  (TrafficLight_Cr1_Cr4) | queue size: 1
+
+[22:52:21.651] ENTER_INTERSECTION      V20  crossed Cr1 -> Cr4 (TrafficLight_Cr1_Cr4)
+
+
+==================================================================================================================
+VEHICLE 24 (TRUCK) - entry=E3, arrivalTime=147,4
+==================================================================================================================
+[22:52:22.244][CREATE][id=24][type=TRUCK][entry=E3]
+
+    path: E3 -> Cr3 -> Cr2 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[22:52:22.252][GEN][FIRST_HOP] V24  (TRUCK) E3 -> Cr3 path=[E3, Cr3, Cr2, Cr1, Cr4, Cr5, S]
+
+[22:52:22.257] QUEUE_IN  V24  (TrafficLight_E3_Cr3) | queue size: 1
+
+[22:52:22.257] ENTER_INTERSECTION      V24  crossed E3 -> Cr3 (TrafficLight_E3_Cr3)
+
+[22:52:23.658] ARRIVE_TO_NEXT_INTERSECTION  V22  Cr1 -> Cr2 (socket)
+
+[22:52:23.663] QUEUE_IN  V22  (TrafficLight_Cr1_Cr2) | queue size: 1
+
+[22:52:24.658] ARRIVE_TO_NEXT_INTERSECTION  V20  Cr4 -> Cr5 (socket)
+
+[22:52:24.663] QUEUE_IN  V20  (TrafficLight_Cr4_Cr5) | queue size: 1
+
+
+==================================================================================================================
+VEHICLE 25 (CAR) - entry=E1, arrivalTime=148,1
+==================================================================================================================
+[22:52:25.208][CREATE][id=25][type=CAR][entry=E1]
+
+    path: E1 -> Cr1 -> Cr2 -> Cr5 -> S
+
+[22:52:25.214][GEN][FIRST_HOP] V25  (CAR) E1 -> Cr1 path=[E1, Cr1, Cr2, Cr5, S]
+
+[22:52:25.217] QUEUE_IN  V25  (TrafficLight_E1_Cr1) | queue size: 1
+
+[22:52:25.219] ENTER_INTERSECTION      V25  crossed E1 -> Cr1 (TrafficLight_E1_Cr1)
+
+[22:52:27.267] ARRIVE_TO_NEXT_INTERSECTION  V24  Cr3 -> Cr2 (socket)
+
+[22:52:27.273] QUEUE_IN  V24  (TrafficLight_Cr3_Cr2) | queue size: 1
+
+==========================================
+[22:52:27.618] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=GREEN] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+[22:52:27.620] ENTER_INTERSECTION      V22  crossed Cr1 -> Cr2 (TrafficLight_Cr1_Cr2)
+
+==========================================
+[22:52:28.095] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+[22:52:28.097] ENTER_INTERSECTION      V23  crossed Cr2 -> Cr3 (TrafficLight_Cr2_Cr3)
+
+[22:52:28.229] ARRIVE_TO_NEXT_INTERSECTION  V25  Cr1 -> Cr2 (socket)
+
+[22:52:28.234] QUEUE_IN  V25  (TrafficLight_Cr1_Cr2) | queue size: 1
+
+[22:52:29.627] ARRIVE_TO_NEXT_INTERSECTION  V22  Cr2 -> Cr5 (socket)
+
+[22:52:29.634] ENTER_INTERSECTION      V25  crossed Cr1 -> Cr2 (TrafficLight_Cr1_Cr2)
+
+[22:52:29.635] QUEUE_IN  V22  (TrafficLight_Cr2_Cr5) | queue size: 1
+
+[22:52:29.640] ENTER_INTERSECTION      V22  crossed Cr2 -> Cr5 (TrafficLight_Cr2_Cr5)
+
+[22:52:31.113] ARRIVE_TO_NEXT_INTERSECTION  V23  Cr3 -> S (socket)
+
+[22:52:31.151] EXIT      V23  left the system from Cr3
+
+[22:52:31.648] ARRIVE_TO_NEXT_INTERSECTION  V22  Cr5 -> S (socket)
+
+==========================================
+[22:52:31.651] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+[22:52:31.653] ENTER_INTERSECTION      V20  crossed Cr4 -> Cr5 (TrafficLight_Cr4_Cr5)
+
+[22:52:31.654] EXIT      V22  left the system from Cr5
+
+[22:52:32.640] ARRIVE_TO_NEXT_INTERSECTION  V25  Cr2 -> Cr5 (socket)
+
+[22:52:32.644] QUEUE_IN  V25  (TrafficLight_Cr2_Cr5) | queue size: 1
+
+==========================================
+[22:52:32.653] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+[22:52:34.663] ARRIVE_TO_NEXT_INTERSECTION  V20  Cr5 -> S (socket)
+
+==========================================
+[22:52:34.667] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+[22:52:34.672] EXIT      V20  left the system from Cr5
+
+==========================================
+[22:52:38.620] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=GREEN] 
+==========================================
+
+[22:52:38.624] ENTER_INTERSECTION      V24  crossed Cr3 -> Cr2 (TrafficLight_Cr3_Cr2)
+
+==========================================
+[22:52:39.098] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+==========================================
+[22:52:42.655] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+[22:52:42.657] ENTER_INTERSECTION      V25  crossed Cr2 -> Cr5 (TrafficLight_Cr2_Cr5)
+
+==========================================
+[22:52:42.666] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+[22:52:43.635] ARRIVE_TO_NEXT_INTERSECTION  V24  Cr2 -> Cr1 (socket)
+
+[22:52:43.642] QUEUE_IN  V24  (TrafficLight_Cr2_Cr1) | queue size: 1
+
+[22:52:45.668] ARRIVE_TO_NEXT_INTERSECTION  V25  Cr5 -> S (socket)
+
+[22:52:45.674] EXIT      V25  left the system from Cr5
+
+==========================================
+[22:52:49.105] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+==========================================
+[22:52:49.626] Traffic Lights: 
+[TrafficLight_E2_Cr2=GREEN] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:52:52.684] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+[22:52:52.690] ENTER_INTERSECTION      V24  crossed Cr2 -> Cr1 (TrafficLight_Cr2_Cr1)
+
+==========================================
+[22:52:53.659] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+==========================================
+[22:52:54.677] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+[22:52:57.697] ARRIVE_TO_NEXT_INTERSECTION  V24  Cr1 -> Cr4 (socket)
+
+[22:52:57.702] QUEUE_IN  V24  (TrafficLight_Cr1_Cr4) | queue size: 1
+
+[22:52:57.702] ENTER_INTERSECTION      V24  crossed Cr1 -> Cr4 (TrafficLight_Cr1_Cr4)
+
+==========================================
+[22:52:59.112] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+==========================================
+[22:52:59.637] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=GREEN] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+
+==================================================================================================================
+VEHICLE 26 (CAR) - entry=E2, arrivalTime=157,0
+==================================================================================================================
+[22:53:00.659][CREATE][id=26][type=CAR][entry=E2]
+
+    path: E2 -> Cr2 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[22:53:00.666][GEN][FIRST_HOP] V26  (CAR) E2 -> Cr2 path=[E2, Cr2, Cr1, Cr4, Cr5, S]
+
+[22:53:00.687] QUEUE_IN  V26  (TrafficLight_E2_Cr2) | queue size: 1
+
+[22:53:02.715] ARRIVE_TO_NEXT_INTERSECTION  V24  Cr4 -> Cr5 (socket)
+
+[22:53:02.731] QUEUE_IN  V24  (TrafficLight_Cr4_Cr5) | queue size: 1
+
+[22:53:02.735] ENTER_INTERSECTION      V24  crossed Cr4 -> Cr5 (TrafficLight_Cr4_Cr5)
+
+==========================================
+[22:53:03.695] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+[22:53:07.748] ARRIVE_TO_NEXT_INTERSECTION  V24  Cr5 -> S (socket)
+
+==========================================
+[22:53:07.763] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+[22:53:07.770] EXIT      V24  left the system from Cr5
+
+==========================================
+[22:53:09.114] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+==========================================
+[22:53:09.640] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=GREEN] 
+==========================================
+
+==========================================
+[22:53:13.699] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+==========================================
+[22:53:14.686] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+==========================================
+[22:53:17.770] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+==========================================
+[22:53:19.120] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+==========================================
+[22:53:19.668] Traffic Lights: 
+[TrafficLight_E2_Cr2=GREEN] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+[22:53:19.728] ENTER_INTERSECTION      V26  crossed E2 -> Cr2 (TrafficLight_E2_Cr2)
+
+[22:53:22.739] ARRIVE_TO_NEXT_INTERSECTION  V26  Cr2 -> Cr1 (socket)
+
+[22:53:22.744] QUEUE_IN  V26  (TrafficLight_Cr2_Cr1) | queue size: 1
+
+[22:53:22.748] ENTER_INTERSECTION      V26  crossed Cr2 -> Cr1 (TrafficLight_Cr2_Cr1)
+
+[22:53:25.755] ARRIVE_TO_NEXT_INTERSECTION  V26  Cr1 -> Cr4 (socket)
+
+==========================================
+[22:53:25.758] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+[22:53:25.762] QUEUE_IN  V26  (TrafficLight_Cr1_Cr4) | queue size: 1
+
+==========================================
+[22:53:27.774] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+==========================================
+[22:53:29.125] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+==========================================
+[22:53:30.733] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=GREEN] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:53:34.695] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+[22:53:34.698] ENTER_INTERSECTION      V26  crossed Cr1 -> Cr4 (TrafficLight_Cr1_Cr4)
+
+==========================================
+[22:53:35.763] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+[22:53:37.715] ARRIVE_TO_NEXT_INTERSECTION  V26  Cr4 -> Cr5 (socket)
+
+[22:53:37.720] QUEUE_IN  V26  (TrafficLight_Cr4_Cr5) | queue size: 1
+
+==========================================
+[22:53:37.782] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+[22:53:37.783] ENTER_INTERSECTION      V26  crossed Cr4 -> Cr5 (TrafficLight_Cr4_Cr5)
+
+==========================================
+[22:53:39.132] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+==========================================
+[22:53:40.739] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=GREEN] 
+==========================================
+
+[22:53:40.791] ARRIVE_TO_NEXT_INTERSECTION  V26  Cr5 -> S (socket)
+
+[22:53:40.804] EXIT      V26  left the system from Cr5
+
+
+==================================================================================================================
+VEHICLE 27 (TRUCK) - entry=E3, arrivalTime=168,0
+==================================================================================================================
+[22:53:44.868][CREATE][id=27][type=TRUCK][entry=E3]
+
+    path: E3 -> Cr3 -> S
+
+[22:53:44.875][GEN][FIRST_HOP] V27  (TRUCK) E3 -> Cr3 path=[E3, Cr3, S]
+
+[22:53:44.882] QUEUE_IN  V27  (TrafficLight_E3_Cr3) | queue size: 1
+
+[22:53:44.888] ENTER_INTERSECTION      V27  crossed E3 -> Cr3 (TrafficLight_E3_Cr3)
+
+==========================================
+[22:53:45.769] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+==========================================
+[22:53:48.785] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+[22:53:49.895] ARRIVE_TO_NEXT_INTERSECTION  V27  Cr3 -> S (socket)
+
+==========================================
+[22:53:49.900] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+[22:53:49.921] EXIT      V27  left the system from Cr3
+
+==========================================
+[22:53:50.744] Traffic Lights: 
+[TrafficLight_E2_Cr2=GREEN] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:53:55.701] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+==========================================
+[22:53:55.778] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+==========================================
+[22:53:58.790] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+==========================================
+[22:53:59.904] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+==========================================
+[22:54:00.754] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=GREEN] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:54:05.785] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+==========================================
+[22:54:08.797] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+==========================================
+[22:54:09.911] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+==========================================
+[22:54:10.761] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=GREEN] 
+==========================================
+
+==========================================
+[22:54:15.713] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+==========================================
+[22:54:15.792] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+==========================================
+[22:54:18.802] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+==========================================
+[22:54:19.916] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+==========================================
+[22:54:20.767] Traffic Lights: 
+[TrafficLight_E2_Cr2=GREEN] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:54:25.798] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+==========================================
+[22:54:28.809] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+==========================================
+[22:54:29.923] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+==========================================
+[22:54:30.771] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=GREEN] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+
+==================================================================================================================
+VEHICLE 28 (MOTORBIKE) - entry=E1, arrivalTime=180,7
+==================================================================================================================
+[22:54:35.370][CREATE][id=28][type=MOTORBIKE][entry=E1]
+
+    path: E1 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[22:54:35.377][GEN][FIRST_HOP] V28  (MOTORBIKE) E1 -> Cr1 path=[E1, Cr1, Cr4, Cr5, S]
+
+[22:54:35.385] ENTER_INTERSECTION      V28  crossed E1 -> Cr1 (TrafficLight_E1_Cr1)
+
+[22:54:35.384] QUEUE_IN  V28  (TrafficLight_E1_Cr1) | queue size: 1
+
+==========================================
+[22:54:35.721] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+[22:54:37.397] ARRIVE_TO_NEXT_INTERSECTION  V28  Cr1 -> Cr4 (socket)
+
+==========================================
+[22:54:37.401] Traffic Lights: 
+[22:54:37.401] QUEUE_IN  V28  (TrafficLight_Cr1_Cr4) | queue size: 1
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+
+==========================================
+
+[22:54:37.403] ENTER_INTERSECTION      V28  crossed Cr1 -> Cr4 (TrafficLight_Cr1_Cr4)
+
+==========================================
+[22:54:38.814] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+[22:54:39.407] ARRIVE_TO_NEXT_INTERSECTION  V28  Cr4 -> Cr5 (socket)
+
+[22:54:39.410] QUEUE_IN  V28  (TrafficLight_Cr4_Cr5) | queue size: 1
+
+[22:54:39.414] ENTER_INTERSECTION      V28  crossed Cr4 -> Cr5 (TrafficLight_Cr4_Cr5)
+
+==========================================
+[22:54:39.930] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+==========================================
+[22:54:40.773] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=GREEN] 
+==========================================
+
+[22:54:41.426] ARRIVE_TO_NEXT_INTERSECTION  V28  Cr5 -> S (socket)
+
+[22:54:41.443] EXIT      V28  left the system from Cr5
+
+
+==================================================================================================================
+VEHICLE 29 (CAR) - entry=E2, arrivalTime=183,6
+==================================================================================================================
+[22:54:47.139][CREATE][id=29][type=CAR][entry=E2]
+
+    path: E2 -> Cr2 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[22:54:47.143][GEN][FIRST_HOP] V29  (CAR) E2 -> Cr2 path=[E2, Cr2, Cr1, Cr4, Cr5, S]
+
+[22:54:47.153] QUEUE_IN  V29  (TrafficLight_E2_Cr2) | queue size: 1
+
+==========================================
+[22:54:47.408] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+==========================================
+[22:54:48.823] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+==========================================
+[22:54:49.938] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+==========================================
+[22:54:50.777] Traffic Lights: 
+[TrafficLight_E2_Cr2=GREEN] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+[22:54:50.779] ENTER_INTERSECTION      V29  crossed E2 -> Cr2 (TrafficLight_E2_Cr2)
+
+[22:54:53.787] ARRIVE_TO_NEXT_INTERSECTION  V29  Cr2 -> Cr1 (socket)
+
+[22:54:53.791] QUEUE_IN  V29  (TrafficLight_Cr2_Cr1) | queue size: 1
+
+==========================================
+[22:54:55.730] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+==========================================
+[22:54:57.412] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+[22:54:57.414] ENTER_INTERSECTION      V29  crossed Cr2 -> Cr1 (TrafficLight_Cr2_Cr1)
+
+==========================================
+[22:54:58.827] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+==========================================
+[22:54:59.941] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+[22:55:00.416] ARRIVE_TO_NEXT_INTERSECTION  V29  Cr1 -> Cr4 (socket)
+
+[22:55:00.421] QUEUE_IN  V29  (TrafficLight_Cr1_Cr4) | queue size: 1
+
+[22:55:00.422] ENTER_INTERSECTION      V29  crossed Cr1 -> Cr4 (TrafficLight_Cr1_Cr4)
+
+==========================================
+[22:55:01.780] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=GREEN] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+[22:55:03.432] ARRIVE_TO_NEXT_INTERSECTION  V29  Cr4 -> Cr5 (socket)
+
+[22:55:03.437] QUEUE_IN  V29  (TrafficLight_Cr4_Cr5) | queue size: 1
+
+[22:55:03.438] ENTER_INTERSECTION      V29  crossed Cr4 -> Cr5 (TrafficLight_Cr4_Cr5)
+
+[22:55:06.448] ARRIVE_TO_NEXT_INTERSECTION  V29  Cr5 -> S (socket)
+
+[22:55:06.456] EXIT      V29  left the system from Cr5
+
+==========================================
+[22:55:08.417] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+==========================================
+[22:55:08.829] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+==========================================
+[22:55:09.946] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+==========================================
+[22:55:11.787] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=GREEN] 
+==========================================
+
+==========================================
+[22:55:15.739] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+==========================================
+[22:55:18.427] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+==========================================
+[22:55:18.834] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+==========================================
+[22:55:19.952] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+==========================================
+[22:55:21.795] Traffic Lights: 
+[TrafficLight_E2_Cr2=GREEN] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+
+==================================================================================================================
+VEHICLE 30 (CAR) - entry=E3, arrivalTime=192,5
+==================================================================================================================
+[22:55:22.735][CREATE][id=30][type=CAR][entry=E3]
+
+    path: E3 -> Cr3 -> Cr2 -> Cr5 -> S
+
+[22:55:22.741][GEN][FIRST_HOP] V30  (CAR) E3 -> Cr3 path=[E3, Cr3, Cr2, Cr5, S]
+
+[22:55:22.747] QUEUE_IN  V30  (TrafficLight_E3_Cr3) | queue size: 1
+
+[22:55:22.753] ENTER_INTERSECTION      V30  crossed E3 -> Cr3 (TrafficLight_E3_Cr3)
+
+[22:55:25.761] ARRIVE_TO_NEXT_INTERSECTION  V30  Cr3 -> Cr2 (socket)
+
+[22:55:25.765] QUEUE_IN  V30  (TrafficLight_Cr3_Cr2) | queue size: 1
+
+==========================================
+[22:55:28.433] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+==========================================
+[22:55:28.842] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+==========================================
+[22:55:29.956] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+==========================================
+[22:55:31.801] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=GREEN] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[22:55:35.747] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+==========================================
+[22:55:38.434] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+==========================================
+[22:55:38.847] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+==========================================
+[22:55:39.966] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+==========================================
+[22:55:41.806] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=GREEN] 
+==========================================
+
+[22:55:41.810] ENTER_INTERSECTION      V30  crossed Cr3 -> Cr2 (TrafficLight_Cr3_Cr2)
+
+[22:55:44.820] ARRIVE_TO_NEXT_INTERSECTION  V30  Cr2 -> Cr5 (socket)
+
+[22:55:44.829] QUEUE_IN  V30  (TrafficLight_Cr2_Cr5) | queue size: 1
+
+==========================================
+[22:55:48.439] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+==========================================
+[22:55:48.855] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+[22:55:48.860] ENTER_INTERSECTION      V30  crossed Cr2 -> Cr5 (TrafficLight_Cr2_Cr5)
+
+==========================================
+[22:55:49.984] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+[22:55:51.871] ARRIVE_TO_NEXT_INTERSECTION  V30  Cr5 -> S (socket)
+
+[22:55:51.903] EXIT      V30  left the system from Cr5
+

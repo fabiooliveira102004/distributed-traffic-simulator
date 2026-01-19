@@ -1,0 +1,1107 @@
+==========================================
+[00:59:57.613] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+==========================================
+[00:59:57.692] Traffic Lights: 
+[TrafficLight_E2_Cr2=GREEN] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+
+==========================================
+[00:59:57.837] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+==========================================
+[00:59:57.945] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+==========================================
+[00:59:58.833] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+
+==================================================================================================================
+VEHICLE 1 (MOTORBIKE) - entry=E1, arrivalTime=1,4
+==================================================================================================================
+[01:00:03.242][CREATE][id=1][type=MOTORBIKE][entry=E1]
+
+    path: E1 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[01:00:03.254][GEN][FIRST_HOP] V1   (MOTORBIKE) E1 -> Cr1 path=[E1, Cr1, Cr4, Cr5, S]
+
+[01:00:03.345] QUEUE_IN  V1   (TrafficLight_E1_Cr1) | queue size: 1
+
+[01:00:03.347] ENTER_INTERSECTION      V1   crossed E1 -> Cr1 (TrafficLight_E1_Cr1)
+
+
+==================================================================================================================
+VEHICLE 2 (TRUCK) - entry=E2, arrivalTime=2,5
+==================================================================================================================
+[01:00:04.427][CREATE][id=2][type=TRUCK][entry=E2]
+
+    path: E2 -> Cr2 -> Cr5 -> S
+
+[01:00:04.430][GEN][FIRST_HOP] V2   (TRUCK) E2 -> Cr2 path=[E2, Cr2, Cr5, S]
+
+[01:00:04.519] QUEUE_IN  V2   (TrafficLight_E2_Cr2) | queue size: 1
+
+[01:00:04.523] ENTER_INTERSECTION      V2   crossed E2 -> Cr2 (TrafficLight_E2_Cr2)
+
+
+==================================================================================================================
+VEHICLE 3 (CAR) - entry=E3, arrivalTime=2,8
+==================================================================================================================
+[01:00:04.709][CREATE][id=3][type=CAR][entry=E3]
+
+    path: E3 -> Cr3 -> S
+
+[01:00:04.712][GEN][FIRST_HOP] V3   (CAR) E3 -> Cr3 path=[E3, Cr3, S]
+
+[01:00:04.777] QUEUE_IN  V3   (TrafficLight_E3_Cr3) | queue size: 1
+
+[01:00:04.779] ENTER_INTERSECTION      V3   crossed E3 -> Cr3 (TrafficLight_E3_Cr3)
+
+[01:00:05.355] ARRIVE_TO_NEXT_INTERSECTION  V1   Cr1 -> Cr4 (socket)
+
+[01:00:05.763] QUEUE_IN  V1   (TrafficLight_Cr1_Cr4) | queue size: 1
+
+[01:00:05.772] ENTER_INTERSECTION      V1   crossed Cr1 -> Cr4 (TrafficLight_Cr1_Cr4)
+
+
+==================================================================================================================
+VEHICLE 4 (CAR) - entry=E1, arrivalTime=5,4
+==================================================================================================================
+[01:00:07.271][CREATE][id=4][type=CAR][entry=E1]
+
+    path: E1 -> Cr1 -> Cr2 -> Cr5 -> S
+
+[01:00:07.281][GEN][FIRST_HOP] V4   (CAR) E1 -> Cr1 path=[E1, Cr1, Cr2, Cr5, S]
+
+[01:00:07.310] QUEUE_IN  V4   (TrafficLight_E1_Cr1) | queue size: 1
+
+[01:00:07.312] ENTER_INTERSECTION      V4   crossed E1 -> Cr1 (TrafficLight_E1_Cr1)
+
+[01:00:07.791] ARRIVE_TO_NEXT_INTERSECTION  V1   Cr4 -> Cr5 (socket)
+
+[01:00:07.873] ARRIVE_TO_NEXT_INTERSECTION  V3   Cr3 -> S (socket)
+
+==========================================
+[01:00:07.888] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+[01:00:07.916] QUEUE_IN  V1   (TrafficLight_Cr4_Cr5) | queue size: 1
+
+[01:00:07.952] EXIT      V3   left the system from Cr3
+
+
+==================================================================================================================
+VEHICLE 5 (CAR) - entry=E2, arrivalTime=6,3
+==================================================================================================================
+[01:00:08.287][CREATE][id=5][type=CAR][entry=E2]
+
+    path: E2 -> Cr2 -> Cr3 -> S
+
+[01:00:08.290][GEN][FIRST_HOP] V5   (CAR) E2 -> Cr2 path=[E2, Cr2, Cr3, S]
+
+[01:00:08.296] QUEUE_IN  V5   (TrafficLight_E2_Cr2) | queue size: 1
+
+==========================================
+[01:00:08.847] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+[01:00:08.853] ENTER_INTERSECTION      V1   crossed Cr4 -> Cr5 (TrafficLight_Cr4_Cr5)
+
+
+==================================================================================================================
+VEHICLE 6 (MOTORBIKE) - entry=E3, arrivalTime=7,4
+==================================================================================================================
+[01:00:09.334][CREATE][id=6][type=MOTORBIKE][entry=E3]
+
+    path: E3 -> Cr3 -> Cr2 -> Cr5 -> S
+
+[01:00:09.338][GEN][FIRST_HOP] V6   (MOTORBIKE) E3 -> Cr3 path=[E3, Cr3, Cr2, Cr5, S]
+
+[01:00:09.343] QUEUE_IN  V6   (TrafficLight_E3_Cr3) | queue size: 1
+
+
+==================================================================================================================
+VEHICLE 7 (CAR) - entry=E1, arrivalTime=7,5
+==================================================================================================================
+[01:00:09.513][CREATE][id=7][type=CAR][entry=E1]
+
+    path: E1 -> Cr1 -> Cr2 -> Cr3 -> S
+
+[01:00:09.517][GEN][FIRST_HOP] V7   (CAR) E1 -> Cr1 path=[E1, Cr1, Cr2, Cr3, S]
+
+[01:00:09.522] QUEUE_IN  V7   (TrafficLight_E1_Cr1) | queue size: 1
+
+[01:00:09.553] ARRIVE_TO_NEXT_INTERSECTION  V2   Cr2 -> Cr5 (socket)
+
+==========================================
+[01:00:09.562] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=GREEN] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+[01:00:09.562] QUEUE_IN  V2   (TrafficLight_Cr2_Cr5) | queue size: 1
+
+
+
+==================================================================================================================
+VEHICLE 8 (CAR) - entry=E2, arrivalTime=7,7
+==================================================================================================================
+[01:00:09.679][CREATE][id=8][type=CAR][entry=E2]
+
+    path: E2 -> Cr2 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[01:00:09.681][GEN][FIRST_HOP] V8   (CAR) E2 -> Cr2 path=[E2, Cr2, Cr1, Cr4, Cr5, S]
+
+[01:00:09.684] QUEUE_IN  V8   (TrafficLight_E2_Cr2) | queue size: 2
+
+[01:00:10.327] ARRIVE_TO_NEXT_INTERSECTION  V4   Cr1 -> Cr2 (socket)
+
+[01:00:10.333] QUEUE_IN  V4   (TrafficLight_Cr1_Cr2) | queue size: 1
+
+==========================================
+[01:00:10.335] ENTER_INTERSECTION      V4   crossed Cr1 -> Cr2 (TrafficLight_Cr1_Cr2)
+[01:00:10.335] Traffic Lights: 
+
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+[01:00:10.868] ARRIVE_TO_NEXT_INTERSECTION  V1   Cr5 -> S (socket)
+
+[01:00:10.896] EXIT      V1   left the system from Cr5
+
+
+==================================================================================================================
+VEHICLE 9 (CAR) - entry=E3, arrivalTime=9,8
+==================================================================================================================
+[01:00:11.781][CREATE][id=9][type=CAR][entry=E3]
+
+    path: E3 -> Cr3 -> Cr2 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[01:00:11.785][GEN][FIRST_HOP] V9   (CAR) E3 -> Cr3 path=[E3, Cr3, Cr2, Cr1, Cr4, Cr5, S]
+
+[01:00:11.794] QUEUE_IN  V9   (TrafficLight_E3_Cr3) | queue size: 2
+
+
+==================================================================================================================
+VEHICLE 10 (MOTORBIKE) - entry=E1, arrivalTime=10,7
+==================================================================================================================
+[01:00:12.696][CREATE][id=10][type=MOTORBIKE][entry=E1]
+
+    path: E1 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[01:00:12.698][GEN][FIRST_HOP] V10  (MOTORBIKE) E1 -> Cr1 path=[E1, Cr1, Cr4, Cr5, S]
+
+[01:00:12.701] QUEUE_IN  V10  (TrafficLight_E1_Cr1) | queue size: 2
+
+[01:00:13.343] ARRIVE_TO_NEXT_INTERSECTION  V4   Cr2 -> Cr5 (socket)
+
+[01:00:13.355] QUEUE_IN  V4   (TrafficLight_Cr2_Cr5) | queue size: 2
+
+
+==================================================================================================================
+VEHICLE 11 (CAR) - entry=E2, arrivalTime=11,5
+==================================================================================================================
+[01:00:13.473][CREATE][id=11][type=CAR][entry=E2]
+
+    path: E2 -> Cr2 -> Cr5 -> S
+
+[01:00:13.482][GEN][FIRST_HOP] V11  (CAR) E2 -> Cr2 path=[E2, Cr2, Cr5, S]
+
+[01:00:13.488] QUEUE_IN  V11  (TrafficLight_E2_Cr2) | queue size: 3
+
+
+==================================================================================================================
+VEHICLE 12 (CAR) - entry=E3, arrivalTime=12,1
+==================================================================================================================
+[01:00:14.156][CREATE][id=12][type=CAR][entry=E3]
+
+    path: E3 -> Cr3 -> S
+
+[01:00:14.159][GEN][FIRST_HOP] V12  (CAR) E3 -> Cr3 path=[E3, Cr3, S]
+
+[01:00:14.167] QUEUE_IN  V12  (TrafficLight_E3_Cr3) | queue size: 3
+
+
+==================================================================================================================
+VEHICLE 13 (CAR) - entry=E1, arrivalTime=12,4
+==================================================================================================================
+[01:00:14.452][CREATE][id=13][type=CAR][entry=E1]
+
+    path: E1 -> Cr1 -> Cr2 -> Cr5 -> S
+
+[01:00:14.457][GEN][FIRST_HOP] V13  (CAR) E1 -> Cr1 path=[E1, Cr1, Cr2, Cr5, S]
+
+[01:00:14.462] QUEUE_IN  V13  (TrafficLight_E1_Cr1) | queue size: 3
+
+
+==================================================================================================================
+VEHICLE 14 (CAR) - entry=E2, arrivalTime=13,9
+==================================================================================================================
+[01:00:15.961][CREATE][id=14][type=CAR][entry=E2]
+
+    path: E2 -> Cr2 -> Cr3 -> S
+
+[01:00:15.967][GEN][FIRST_HOP] V14  (CAR) E2 -> Cr2 path=[E2, Cr2, Cr3, S]
+
+[01:00:15.973] QUEUE_IN  V14  (TrafficLight_E2_Cr2) | queue size: 4
+
+
+==================================================================================================================
+VEHICLE 15 (MOTORBIKE) - entry=E3, arrivalTime=15,0
+==================================================================================================================
+[01:00:17.032][CREATE][id=15][type=MOTORBIKE][entry=E3]
+
+    path: E3 -> Cr3 -> Cr2 -> Cr5 -> S
+
+[01:00:17.037][GEN][FIRST_HOP] V15  (MOTORBIKE) E3 -> Cr3 path=[E3, Cr3, Cr2, Cr5, S]
+
+[01:00:17.042] QUEUE_IN  V15  (TrafficLight_E3_Cr3) | queue size: 4
+
+
+==================================================================================================================
+VEHICLE 16 (CAR) - entry=E1, arrivalTime=15,2
+==================================================================================================================
+[01:00:17.259][CREATE][id=16][type=CAR][entry=E1]
+
+    path: E1 -> Cr1 -> Cr2 -> Cr3 -> S
+
+[01:00:17.263][GEN][FIRST_HOP] V16  (CAR) E1 -> Cr1 path=[E1, Cr1, Cr2, Cr3, S]
+
+[01:00:17.270] QUEUE_IN  V16  (TrafficLight_E1_Cr1) | queue size: 4
+
+==========================================
+[01:00:17.890] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+==========================================
+
+[01:00:17.893] ENTER_INTERSECTION      V6   crossed E3 -> Cr3 (TrafficLight_E3_Cr3)
+
+==========================================
+[01:00:17.964] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+
+==================================================================================================================
+VEHICLE 17 (CAR) - entry=E2, arrivalTime=16,8
+==================================================================================================================
+[01:00:18.867][CREATE][id=17][type=CAR][entry=E2]
+
+    path: E2 -> Cr2 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[01:00:18.870][GEN][FIRST_HOP] V17  (CAR) E2 -> Cr2 path=[E2, Cr2, Cr1, Cr4, Cr5, S]
+
+[01:00:18.876] QUEUE_IN  V17  (TrafficLight_E2_Cr2) | queue size: 5
+
+==========================================
+[01:00:19.563] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=GREEN] 
+==========================================
+
+==========================================
+[01:00:19.852] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+
+==================================================================================================================
+VEHICLE 18 (CAR) - entry=E3, arrivalTime=17,7
+==================================================================================================================
+[01:00:19.854][CREATE][id=18][type=CAR][entry=E3]
+[01:00:19.855] ENTER_INTERSECTION      V2   crossed Cr2 -> Cr5 (TrafficLight_Cr2_Cr5)
+
+    path: E3 -> Cr3 -> Cr2 -> Cr1 -> Cr4 -> Cr5 -> S
+
+
+[01:00:19.856][GEN][FIRST_HOP] V18  (CAR) E3 -> Cr3 path=[E3, Cr3, Cr2, Cr1, Cr4, Cr5, S]
+
+[01:00:19.860] QUEUE_IN  V18  (TrafficLight_E3_Cr3) | queue size: 4
+
+[01:00:19.901] ARRIVE_TO_NEXT_INTERSECTION  V6   Cr3 -> Cr2 (socket)
+
+[01:00:19.917] ENTER_INTERSECTION      V9   crossed E3 -> Cr3 (TrafficLight_E3_Cr3)
+
+[01:00:19.917] QUEUE_IN  V6   (TrafficLight_Cr3_Cr2) | queue size: 1
+
+[01:00:19.927] ENTER_INTERSECTION      V6   crossed Cr3 -> Cr2 (TrafficLight_Cr3_Cr2)
+
+
+==================================================================================================================
+VEHICLE 19 (CAR) - entry=E1, arrivalTime=18,2
+==================================================================================================================
+[01:00:20.298][CREATE][id=19][type=CAR][entry=E1]
+
+    path: E1 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[01:00:20.310][GEN][FIRST_HOP] V19  (CAR) E1 -> Cr1 path=[E1, Cr1, Cr4, Cr5, S]
+
+==========================================
+[01:00:20.368] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+[01:00:20.382] ENTER_INTERSECTION      V7   crossed E1 -> Cr1 (TrafficLight_E1_Cr1)
+
+[01:00:20.373] QUEUE_IN  V19  (TrafficLight_E1_Cr1) | queue size: 5
+
+
+==================================================================================================================
+VEHICLE 20 (CAR) - entry=E2, arrivalTime=19,2
+==================================================================================================================
+[01:00:21.369][CREATE][id=20][type=CAR][entry=E2]
+
+    path: E2 -> Cr2 -> Cr5 -> S
+
+[01:00:21.373][GEN][FIRST_HOP] V20  (CAR) E2 -> Cr2 path=[E2, Cr2, Cr5, S]
+
+[01:00:21.389] QUEUE_IN  V20  (TrafficLight_E2_Cr2) | queue size: 6
+
+
+==================================================================================================================
+VEHICLE 21 (CAR) - entry=E3, arrivalTime=19,3
+==================================================================================================================
+[01:00:21.467][CREATE][id=21][type=CAR][entry=E3]
+
+    path: E3 -> Cr3 -> S
+
+[01:00:21.471][GEN][FIRST_HOP] V21  (CAR) E3 -> Cr3 path=[E3, Cr3, S]
+
+[01:00:21.474] QUEUE_IN  V21  (TrafficLight_E3_Cr3) | queue size: 4
+
+[01:00:21.938] ARRIVE_TO_NEXT_INTERSECTION  V6   Cr2 -> Cr5 (socket)
+
+[01:00:21.969] QUEUE_IN  V6   (TrafficLight_Cr2_Cr5) | queue size: 2
+
+
+==================================================================================================================
+VEHICLE 22 (MOTORBIKE) - entry=E1, arrivalTime=19,9
+==================================================================================================================
+[01:00:22.068][CREATE][id=22][type=MOTORBIKE][entry=E1]
+
+    path: E1 -> Cr1 -> Cr2 -> Cr5 -> S
+
+[01:00:22.075][GEN][FIRST_HOP] V22  (MOTORBIKE) E1 -> Cr1 path=[E1, Cr1, Cr2, Cr5, S]
+
+[01:00:22.097] QUEUE_IN  V22  (TrafficLight_E1_Cr1) | queue size: 5
+
+[01:00:22.925] ARRIVE_TO_NEXT_INTERSECTION  V9   Cr3 -> Cr2 (socket)
+
+[01:00:22.929] ENTER_INTERSECTION      V12  crossed E3 -> Cr3 (TrafficLight_E3_Cr3)
+
+[01:00:22.930] QUEUE_IN  V9   (TrafficLight_Cr3_Cr2) | queue size: 1
+
+[01:00:22.933] ENTER_INTERSECTION      V9   crossed Cr3 -> Cr2 (TrafficLight_Cr3_Cr2)
+
+[01:00:23.413] ARRIVE_TO_NEXT_INTERSECTION  V7   Cr1 -> Cr2 (socket)
+
+[01:00:23.419] QUEUE_IN  V7   (TrafficLight_Cr1_Cr2) | queue size: 1
+[01:00:23.419] ENTER_INTERSECTION      V10  crossed E1 -> Cr1 (TrafficLight_E1_Cr1)
+
+
+
+==================================================================================================================
+VEHICLE 23 (CAR) - entry=E2, arrivalTime=21,4
+==================================================================================================================
+[01:00:23.655][CREATE][id=23][type=CAR][entry=E2]
+
+    path: E2 -> Cr2 -> Cr3 -> S
+
+[01:00:23.657][GEN][FIRST_HOP] V23  (CAR) E2 -> Cr2 path=[E2, Cr2, Cr3, S]
+
+[01:00:23.658] QUEUE_IN  V23  (TrafficLight_E2_Cr2) | queue size: 7
+
+
+==================================================================================================================
+VEHICLE 24 (TRUCK) - entry=E3, arrivalTime=21,5
+==================================================================================================================
+[01:00:23.766][CREATE][id=24][type=TRUCK][entry=E3]
+
+    path: E3 -> Cr3 -> Cr2 -> Cr5 -> S
+
+[01:00:23.768][GEN][FIRST_HOP] V24  (TRUCK) E3 -> Cr3 path=[E3, Cr3, Cr2, Cr5, S]
+
+[01:00:23.770] QUEUE_IN  V24  (TrafficLight_E3_Cr3) | queue size: 4
+
+
+==================================================================================================================
+VEHICLE 25 (CAR) - entry=E1, arrivalTime=21,8
+==================================================================================================================
+[01:00:24.018][CREATE][id=25][type=CAR][entry=E1]
+
+    path: E1 -> Cr1 -> Cr2 -> Cr3 -> S
+
+[01:00:24.022][GEN][FIRST_HOP] V25  (CAR) E1 -> Cr1 path=[E1, Cr1, Cr2, Cr3, S]
+
+[01:00:24.026] QUEUE_IN  V25  (TrafficLight_E1_Cr1) | queue size: 5
+
+[01:00:24.871] ARRIVE_TO_NEXT_INTERSECTION  V2   Cr5 -> S (socket)
+
+[01:00:24.878] ENTER_INTERSECTION      V4   crossed Cr2 -> Cr5 (TrafficLight_Cr2_Cr5)
+
+
+[01:00:24.888] EXIT      V2   left the system from Cr5
+==================================================================================================================
+
+VEHICLE 26 (CAR) - entry=E2, arrivalTime=22,6
+==================================================================================================================
+[01:00:24.889][CREATE][id=26][type=CAR][entry=E2]
+
+    path: E2 -> Cr2 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[01:00:24.892][GEN][FIRST_HOP] V26  (CAR) E2 -> Cr2 path=[E2, Cr2, Cr1, Cr4, Cr5, S]
+
+[01:00:24.896] QUEUE_IN  V26  (TrafficLight_E2_Cr2) | queue size: 8
+
+[01:00:25.423] ARRIVE_TO_NEXT_INTERSECTION  V10  Cr1 -> Cr4 (socket)
+
+[01:00:25.428] ENTER_INTERSECTION      V13  crossed E1 -> Cr1 (TrafficLight_E1_Cr1)
+
+[01:00:25.433] ENTER_INTERSECTION      V10  crossed Cr1 -> Cr4 (TrafficLight_Cr1_Cr4)
+
+[01:00:25.433] QUEUE_IN  V10  (TrafficLight_Cr1_Cr4) | queue size: 1
+
+[01:00:25.938] ARRIVE_TO_NEXT_INTERSECTION  V9   Cr2 -> Cr1 (socket)
+[01:00:25.938] ARRIVE_TO_NEXT_INTERSECTION  V12  Cr3 -> S (socket)
+
+
+[01:00:25.941] ENTER_INTERSECTION      V15  crossed E3 -> Cr3 (TrafficLight_E3_Cr3)
+
+[01:00:25.943] QUEUE_IN  V9   (TrafficLight_Cr2_Cr1) | queue size: 1
+[01:00:25.944] EXIT      V12  left the system from Cr3
+
+
+
+==================================================================================================================
+VEHICLE 27 (TRUCK) - entry=E3, arrivalTime=24,1
+==================================================================================================================
+[01:00:26.360][CREATE][id=27][type=TRUCK][entry=E3]
+
+    path: E3 -> Cr3 -> Cr2 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[01:00:26.379][GEN][FIRST_HOP] V27  (TRUCK) E3 -> Cr3 path=[E3, Cr3, Cr2, Cr1, Cr4, Cr5, S]
+
+[01:00:26.382] QUEUE_IN  V27  (TrafficLight_E3_Cr3) | queue size: 4
+
+
+==================================================================================================================
+VEHICLE 28 (MOTORBIKE) - entry=E1, arrivalTime=24,3
+==================================================================================================================
+[01:00:26.619][CREATE][id=28][type=MOTORBIKE][entry=E1]
+
+    path: E1 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[01:00:26.621][GEN][FIRST_HOP] V28  (MOTORBIKE) E1 -> Cr1 path=[E1, Cr1, Cr4, Cr5, S]
+
+[01:00:26.624] QUEUE_IN  V28  (TrafficLight_E1_Cr1) | queue size: 5
+
+
+==================================================================================================================
+VEHICLE 29 (CAR) - entry=E2, arrivalTime=24,8
+==================================================================================================================
+[01:00:27.070][CREATE][id=29][type=CAR][entry=E2]
+
+    path: E2 -> Cr2 -> Cr5 -> S
+
+[01:00:27.073][GEN][FIRST_HOP] V29  (CAR) E2 -> Cr2 path=[E2, Cr2, Cr5, S]
+
+[01:00:27.077] QUEUE_IN  V29  (TrafficLight_E2_Cr2) | queue size: 9
+
+
+==================================================================================================================
+VEHICLE 30 (CAR) - entry=E3, arrivalTime=25,1
+==================================================================================================================
+[01:00:27.419][CREATE][id=30][type=CAR][entry=E3]
+
+    path: E3 -> Cr3 -> S
+
+[01:00:27.424][GEN][FIRST_HOP] V30  (CAR) E3 -> Cr3 path=[E3, Cr3, S]
+
+[01:00:27.430] QUEUE_IN  V30  (TrafficLight_E3_Cr3) | queue size: 5
+
+[01:00:27.447] ARRIVE_TO_NEXT_INTERSECTION  V10  Cr4 -> Cr5 (socket)
+
+[01:00:27.453] QUEUE_IN  V10  (TrafficLight_Cr4_Cr5) | queue size: 1
+
+[01:00:27.886] ARRIVE_TO_NEXT_INTERSECTION  V4   Cr5 -> S (socket)
+
+[01:00:27.890] ENTER_INTERSECTION      V6   crossed Cr2 -> Cr5 (TrafficLight_Cr2_Cr5)
+
+[01:00:27.893] EXIT      V4   left the system from Cr5
+
+[01:00:27.948] ARRIVE_TO_NEXT_INTERSECTION  V15  Cr3 -> Cr2 (socket)
+
+[01:00:27.953] ENTER_INTERSECTION      V18  crossed E3 -> Cr3 (TrafficLight_E3_Cr3)
+[01:00:27.953] QUEUE_IN  V15  (TrafficLight_Cr3_Cr2) | queue size: 1
+
+
+[01:00:27.954] ENTER_INTERSECTION      V15  crossed Cr3 -> Cr2 (TrafficLight_Cr3_Cr2)
+
+
+==================================================================================================================
+VEHICLE 31 (CAR) - entry=E1, arrivalTime=25,7
+==================================================================================================================
+[01:00:28.017][CREATE][id=31][type=CAR][entry=E1]
+
+    path: E1 -> Cr1 -> Cr2 -> Cr5 -> S
+
+[01:00:28.020][GEN][FIRST_HOP] V31  (CAR) E1 -> Cr1 path=[E1, Cr1, Cr2, Cr5, S]
+
+[01:00:28.025] QUEUE_IN  V31  (TrafficLight_E1_Cr1) | queue size: 6
+
+
+==================================================================================================================
+VEHICLE 32 (CAR) - entry=E2, arrivalTime=25,9
+==================================================================================================================
+[01:00:28.165][CREATE][id=32][type=CAR][entry=E2]
+
+    path: E2 -> Cr2 -> Cr3 -> S
+
+[01:00:28.167][GEN][FIRST_HOP] V32  (CAR) E2 -> Cr2 path=[E2, Cr2, Cr3, S]
+
+[01:00:28.168] QUEUE_IN  V32  (TrafficLight_E2_Cr2) | queue size: 10
+
+[01:00:28.440] ARRIVE_TO_NEXT_INTERSECTION  V13  Cr1 -> Cr2 (socket)
+
+[01:00:28.444] QUEUE_IN  V13  (TrafficLight_Cr1_Cr2) | queue size: 2
+[01:00:28.444] ENTER_INTERSECTION      V16  crossed E1 -> Cr1 (TrafficLight_E1_Cr1)
+
+
+[01:00:29.896] ARRIVE_TO_NEXT_INTERSECTION  V6   Cr5 -> S (socket)
+
+[01:00:29.901] EXIT      V6   left the system from Cr5
+
+[01:00:29.964] ARRIVE_TO_NEXT_INTERSECTION  V15  Cr2 -> Cr5 (socket)
+
+[01:00:29.968] QUEUE_IN  V15  (TrafficLight_Cr2_Cr5) | queue size: 1
+==========================================
+
+[01:00:29.968] Traffic Lights: 
+[TrafficLight_E2_Cr2=GREEN] [TrafficLight_Cr1_Cr2=RED] [TrafficLight_Cr3_Cr2=RED] 
+==========================================
+[01:00:29.970] ENTER_INTERSECTION      V15  crossed Cr2 -> Cr5 (TrafficLight_Cr2_Cr5)
+
+
+[01:00:29.972] ENTER_INTERSECTION      V5   crossed E2 -> Cr2 (TrafficLight_E2_Cr2)
+
+[01:00:30.959] ARRIVE_TO_NEXT_INTERSECTION  V18  Cr3 -> Cr2 (socket)
+
+[01:00:30.965] ENTER_INTERSECTION      V21  crossed E3 -> Cr3 (TrafficLight_E3_Cr3)
+
+[01:00:30.967] QUEUE_IN  V18  (TrafficLight_Cr3_Cr2) | queue size: 1
+
+[01:00:31.452] ARRIVE_TO_NEXT_INTERSECTION  V16  Cr1 -> Cr2 (socket)
+
+[01:00:31.456] ENTER_INTERSECTION      V19  crossed E1 -> Cr1 (TrafficLight_E1_Cr1)
+[01:00:31.456] QUEUE_IN  V16  (TrafficLight_Cr1_Cr2) | queue size: 3
+
+
+[01:00:31.976] ARRIVE_TO_NEXT_INTERSECTION  V15  Cr5 -> S (socket)
+
+==========================================
+[01:00:31.984] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+[01:00:31.988] ENTER_INTERSECTION      V10  crossed Cr4 -> Cr5 (TrafficLight_Cr4_Cr5)
+
+[01:00:31.990] EXIT      V15  left the system from Cr5
+
+
+==================================================================================================================
+VEHICLE 33 (CAR) - entry=E3, arrivalTime=30,0
+==================================================================================================================
+[01:00:32.355][CREATE][id=33][type=CAR][entry=E3]
+
+    path: E3 -> Cr3 -> Cr2 -> Cr5 -> S
+
+[01:00:32.360][GEN][FIRST_HOP] V33  (CAR) E3 -> Cr3 path=[E3, Cr3, Cr2, Cr5, S]
+
+[01:00:32.364] QUEUE_IN  V33  (TrafficLight_E3_Cr3) | queue size: 4
+
+
+==================================================================================================================
+VEHICLE 34 (CAR) - entry=E1, arrivalTime=30,3
+==================================================================================================================
+[01:00:32.646][CREATE][id=34][type=CAR][entry=E1]
+
+    path: E1 -> Cr1 -> Cr2 -> Cr3 -> S
+
+[01:00:32.648][GEN][FIRST_HOP] V34  (CAR) E1 -> Cr1 path=[E1, Cr1, Cr2, Cr3, S]
+
+[01:00:32.650] QUEUE_IN  V34  (TrafficLight_E1_Cr1) | queue size: 5
+
+
+==================================================================================================================
+VEHICLE 35 (TRUCK) - entry=E2, arrivalTime=30,6
+==================================================================================================================
+[01:00:32.942][CREATE][id=35][type=TRUCK][entry=E2]
+
+    path: E2 -> Cr2 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[01:00:32.945][GEN][FIRST_HOP] V35  (TRUCK) E2 -> Cr2 path=[E2, Cr2, Cr1, Cr4, Cr5, S]
+
+[01:00:32.948] QUEUE_IN  V35  (TrafficLight_E2_Cr2) | queue size: 10
+
+[01:00:32.977] ARRIVE_TO_NEXT_INTERSECTION  V5   Cr2 -> Cr3 (socket)
+
+[01:00:32.979] ENTER_INTERSECTION      V8   crossed E2 -> Cr2 (TrafficLight_E2_Cr2)
+
+[01:00:32.979] QUEUE_IN  V5   (TrafficLight_Cr2_Cr3) | queue size: 1
+
+
+==================================================================================================================
+VEHICLE 36 (CAR) - entry=E3, arrivalTime=31,4
+==================================================================================================================
+[01:00:33.762][CREATE][id=36][type=CAR][entry=E3]
+
+    path: E3 -> Cr3 -> Cr2 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[01:00:33.779][GEN][FIRST_HOP] V36  (CAR) E3 -> Cr3 path=[E3, Cr3, Cr2, Cr1, Cr4, Cr5, S]
+
+[01:00:33.783] QUEUE_IN  V36  (TrafficLight_E3_Cr3) | queue size: 5
+
+[01:00:33.971] ARRIVE_TO_NEXT_INTERSECTION  V21  Cr3 -> S (socket)
+
+==========================================
+[01:00:33.975] Traffic Lights: 
+[TrafficLight_E3_Cr3=RED] [TrafficLight_Cr2_Cr3=GREEN] 
+==========================================
+
+[01:00:33.977] ENTER_INTERSECTION      V5   crossed Cr2 -> Cr3 (TrafficLight_Cr2_Cr3)
+
+[01:00:33.982] EXIT      V21  left the system from Cr3
+
+[01:00:33.993] ARRIVE_TO_NEXT_INTERSECTION  V10  Cr5 -> S (socket)
+
+[01:00:33.998] EXIT      V10  left the system from Cr5
+
+[01:00:34.465] ARRIVE_TO_NEXT_INTERSECTION  V19  Cr1 -> Cr4 (socket)
+
+[01:00:34.469] ENTER_INTERSECTION      V22  crossed E1 -> Cr1 (TrafficLight_E1_Cr1)
+
+[01:00:34.471] QUEUE_IN  V19  (TrafficLight_Cr1_Cr4) | queue size: 1
+
+
+==================================================================================================================
+VEHICLE 37 (MOTORBIKE) - entry=E1, arrivalTime=33,0
+==================================================================================================================
+[01:00:35.354][CREATE][id=37][type=MOTORBIKE][entry=E1]
+
+    path: E1 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[01:00:35.363][GEN][FIRST_HOP] V37  (MOTORBIKE) E1 -> Cr1 path=[E1, Cr1, Cr4, Cr5, S]
+
+[01:00:35.368] QUEUE_IN  V37  (TrafficLight_E1_Cr1) | queue size: 5
+
+[01:00:35.991] ARRIVE_TO_NEXT_INTERSECTION  V8   Cr2 -> Cr1 (socket)
+
+[01:00:35.997] ENTER_INTERSECTION      V11  crossed E2 -> Cr2 (TrafficLight_E2_Cr2)
+
+[01:00:35.998] QUEUE_IN  V8   (TrafficLight_Cr2_Cr1) | queue size: 2
+
+[01:00:36.476] ARRIVE_TO_NEXT_INTERSECTION  V22  Cr1 -> Cr2 (socket)
+
+==========================================
+[01:00:36.478] Traffic Lights: 
+[TrafficLight_E1_Cr1=RED] [TrafficLight_Cr2_Cr1=GREEN] 
+==========================================
+
+[01:00:36.479] ENTER_INTERSECTION      V9   crossed Cr2 -> Cr1 (TrafficLight_Cr2_Cr1)
+
+[01:00:36.479] QUEUE_IN  V22  (TrafficLight_Cr1_Cr2) | queue size: 4
+
+[01:00:36.986] ARRIVE_TO_NEXT_INTERSECTION  V5   Cr3 -> S (socket)
+
+[01:00:36.993] EXIT      V5   left the system from Cr3
+
+==========================================
+[01:00:37.978] Traffic Lights: 
+[TrafficLight_Cr1_Cr4=GREEN] 
+==========================================
+
+[01:00:37.983] ENTER_INTERSECTION      V19  crossed Cr1 -> Cr4 (TrafficLight_Cr1_Cr4)
+
+
+==================================================================================================================
+VEHICLE 38 (CAR) - entry=E2, arrivalTime=35,8
+==================================================================================================================
+[01:00:38.234][CREATE][id=38][type=CAR][entry=E2]
+
+    path: E2 -> Cr2 -> Cr5 -> S
+
+[01:00:38.238][GEN][FIRST_HOP] V38  (CAR) E2 -> Cr2 path=[E2, Cr2, Cr5, S]
+
+[01:00:38.241] QUEUE_IN  V38  (TrafficLight_E2_Cr2) | queue size: 9
+
+
+==================================================================================================================
+VEHICLE 39 (CAR) - entry=E3, arrivalTime=36,1
+==================================================================================================================
+[01:00:38.495][CREATE][id=39][type=CAR][entry=E3]
+
+    path: E3 -> Cr3 -> S
+
+[01:00:38.498][GEN][FIRST_HOP] V39  (CAR) E3 -> Cr3 path=[E3, Cr3, S]
+
+[01:00:38.501] QUEUE_IN  V39  (TrafficLight_E3_Cr3) | queue size: 6
+
+
+==================================================================================================================
+VEHICLE 40 (CAR) - entry=E1, arrivalTime=36,3
+==================================================================================================================
+[01:00:38.696][CREATE][id=40][type=CAR][entry=E1]
+
+    path: E1 -> Cr1 -> Cr2 -> Cr5 -> S
+
+[01:00:38.699][GEN][FIRST_HOP] V40  (CAR) E1 -> Cr1 path=[E1, Cr1, Cr2, Cr5, S]
+
+[01:00:38.702] QUEUE_IN  V40  (TrafficLight_E1_Cr1) | queue size: 6
+
+[01:00:39.005] ARRIVE_TO_NEXT_INTERSECTION  V11  Cr2 -> Cr5 (socket)
+
+[01:00:39.008] ENTER_INTERSECTION      V14  crossed E2 -> Cr2 (TrafficLight_E2_Cr2)
+
+[01:00:39.010] QUEUE_IN  V11  (TrafficLight_Cr2_Cr5) | queue size: 1
+
+[01:00:39.486] ARRIVE_TO_NEXT_INTERSECTION  V9   Cr1 -> Cr4 (socket)
+
+[01:00:39.492] ENTER_INTERSECTION      V8   crossed Cr2 -> Cr1 (TrafficLight_Cr2_Cr1)
+
+[01:00:39.493] QUEUE_IN  V9   (TrafficLight_Cr1_Cr4) | queue size: 1
+
+
+==================================================================================================================
+VEHICLE 41 (MOTORBIKE) - entry=E2, arrivalTime=37,5
+==================================================================================================================
+[01:00:39.953][CREATE][id=41][type=MOTORBIKE][entry=E2]
+
+    path: E2 -> Cr2 -> Cr3 -> S
+
+[01:00:39.957][GEN][FIRST_HOP] V41  (MOTORBIKE) E2 -> Cr2 path=[E2, Cr2, Cr3, S]
+
+[01:00:39.963] QUEUE_IN  V41  (TrafficLight_E2_Cr2) | queue size: 9
+
+
+==================================================================================================================
+VEHICLE 42 (CAR) - entry=E3, arrivalTime=38,2
+==================================================================================================================
+[01:00:40.570][CREATE][id=42][type=CAR][entry=E3]
+
+    path: E3 -> Cr3 -> Cr2 -> Cr5 -> S
+
+[01:00:40.572][GEN][FIRST_HOP] V42  (CAR) E3 -> Cr3 path=[E3, Cr3, Cr2, Cr5, S]
+
+[01:00:40.573] QUEUE_IN  V42  (TrafficLight_E3_Cr3) | queue size: 7
+
+[01:00:40.993] ARRIVE_TO_NEXT_INTERSECTION  V19  Cr4 -> Cr5 (socket)
+
+[01:00:40.998] ENTER_INTERSECTION      V9   crossed Cr1 -> Cr4 (TrafficLight_Cr1_Cr4)
+
+[01:00:40.999] QUEUE_IN  V19  (TrafficLight_Cr4_Cr5) | queue size: 1
+
+[01:00:41.000] ENTER_INTERSECTION      V19  crossed Cr4 -> Cr5 (TrafficLight_Cr4_Cr5)
+
+[01:00:42.015] ARRIVE_TO_NEXT_INTERSECTION  V14  Cr2 -> Cr3 (socket)
+
+[01:00:42.022] ENTER_INTERSECTION      V17  crossed E2 -> Cr2 (TrafficLight_E2_Cr2)
+
+[01:00:42.023] QUEUE_IN  V14  (TrafficLight_Cr2_Cr3) | queue size: 1
+
+[01:00:42.029] ENTER_INTERSECTION      V14  crossed Cr2 -> Cr3 (TrafficLight_Cr2_Cr3)
+
+[01:00:42.502] ARRIVE_TO_NEXT_INTERSECTION  V8   Cr1 -> Cr4 (socket)
+
+[01:00:42.508] QUEUE_IN  V8   (TrafficLight_Cr1_Cr4) | queue size: 1
+
+
+==================================================================================================================
+VEHICLE 43 (CAR) - entry=E1, arrivalTime=40,7
+==================================================================================================================
+[01:00:43.130][CREATE][id=43][type=CAR][entry=E1]
+
+    path: E1 -> Cr1 -> Cr2 -> Cr3 -> S
+
+[01:00:43.131][GEN][FIRST_HOP] V43  (CAR) E1 -> Cr1 path=[E1, Cr1, Cr2, Cr3, S]
+
+[01:00:43.133] QUEUE_IN  V43  (TrafficLight_E1_Cr1) | queue size: 7
+
+
+==================================================================================================================
+VEHICLE 44 (CAR) - entry=E2, arrivalTime=41,3
+==================================================================================================================
+[01:00:43.686][CREATE][id=44][type=CAR][entry=E2]
+
+    path: E2 -> Cr2 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[01:00:43.693][GEN][FIRST_HOP] V44  (CAR) E2 -> Cr2 path=[E2, Cr2, Cr1, Cr4, Cr5, S]
+
+[01:00:43.698] QUEUE_IN  V44  (TrafficLight_E2_Cr2) | queue size: 9
+
+[01:00:44.004] ARRIVE_TO_NEXT_INTERSECTION  V9   Cr4 -> Cr5 (socket)
+
+[01:00:44.006] ENTER_INTERSECTION      V8   crossed Cr1 -> Cr4 (TrafficLight_Cr1_Cr4)
+
+[01:00:44.007] QUEUE_IN  V9   (TrafficLight_Cr4_Cr5) | queue size: 1
+
+[01:00:44.009] ARRIVE_TO_NEXT_INTERSECTION  V19  Cr5 -> S (socket)
+
+==========================================
+[01:00:44.013] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=GREEN] [TrafficLight_Cr4_Cr5=RED] 
+==========================================
+
+[01:00:44.015] ENTER_INTERSECTION      V11  crossed Cr2 -> Cr5 (TrafficLight_Cr2_Cr5)
+
+[01:00:44.018] EXIT      V19  left the system from Cr5
+
+[01:00:45.029] ARRIVE_TO_NEXT_INTERSECTION  V17  Cr2 -> Cr1 (socket)
+
+[01:00:45.034] ENTER_INTERSECTION      V20  crossed E2 -> Cr2 (TrafficLight_E2_Cr2)
+
+[01:00:45.034] QUEUE_IN  V17  (TrafficLight_Cr2_Cr1) | queue size: 1
+
+[01:00:45.037] ENTER_INTERSECTION      V17  crossed Cr2 -> Cr1 (TrafficLight_Cr2_Cr1)
+
+[01:00:45.038] ARRIVE_TO_NEXT_INTERSECTION  V14  Cr3 -> S (socket)
+
+==========================================
+[01:00:45.042] Traffic Lights: 
+[TrafficLight_E3_Cr3=GREEN] [TrafficLight_Cr2_Cr3=RED] 
+[01:00:45.043] EXIT      V14  left the system from Cr3
+==========================================
+
+
+[01:00:45.044] ENTER_INTERSECTION      V24  crossed E3 -> Cr3 (TrafficLight_E3_Cr3)
+
+
+==================================================================================================================
+VEHICLE 45 (TRUCK) - entry=E3, arrivalTime=44,3
+==================================================================================================================
+[01:00:46.765][CREATE][id=45][type=TRUCK][entry=E3]
+
+    path: E3 -> Cr3 -> Cr2 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[01:00:46.774][GEN][FIRST_HOP] V45  (TRUCK) E3 -> Cr3 path=[E3, Cr3, Cr2, Cr1, Cr4, Cr5, S]
+
+[01:00:46.779] QUEUE_IN  V45  (TrafficLight_E3_Cr3) | queue size: 7
+
+[01:00:47.015] ARRIVE_TO_NEXT_INTERSECTION  V8   Cr4 -> Cr5 (socket)
+
+[01:00:47.022] QUEUE_IN  V8   (TrafficLight_Cr4_Cr5) | queue size: 2
+
+[01:00:47.021] ARRIVE_TO_NEXT_INTERSECTION  V11  Cr5 -> S (socket)
+
+[01:00:47.028] EXIT      V11  left the system from Cr5
+
+
+==================================================================================================================
+VEHICLE 46 (CAR) - entry=E1, arrivalTime=45,0
+==================================================================================================================
+[01:00:47.505][CREATE][id=46][type=CAR][entry=E1]
+
+    path: E1 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[01:00:47.507][GEN][FIRST_HOP] V46  (CAR) E1 -> Cr1 path=[E1, Cr1, Cr4, Cr5, S]
+
+[01:00:47.508] QUEUE_IN  V46  (TrafficLight_E1_Cr1) | queue size: 8
+
+
+==================================================================================================================
+VEHICLE 47 (CAR) - entry=E2, arrivalTime=45,4
+==================================================================================================================
+[01:00:47.850][CREATE][id=47][type=CAR][entry=E2]
+
+    path: E2 -> Cr2 -> Cr5 -> S
+
+[01:00:47.854][GEN][FIRST_HOP] V47  (CAR) E2 -> Cr2 path=[E2, Cr2, Cr5, S]
+
+[01:00:47.857] QUEUE_IN  V47  (TrafficLight_E2_Cr2) | queue size: 9
+
+[01:00:48.038] ARRIVE_TO_NEXT_INTERSECTION  V20  Cr2 -> Cr5 (socket)
+
+[01:00:48.040] ENTER_INTERSECTION      V23  crossed E2 -> Cr2 (TrafficLight_E2_Cr2)
+
+[01:00:48.041] QUEUE_IN  V20  (TrafficLight_Cr2_Cr5) | queue size: 1
+
+[01:00:48.043] ENTER_INTERSECTION      V20  crossed Cr2 -> Cr5 (TrafficLight_Cr2_Cr5)
+
+[01:00:48.043] ARRIVE_TO_NEXT_INTERSECTION  V17  Cr1 -> Cr4 (socket)
+
+[01:00:48.047] QUEUE_IN  V17  (TrafficLight_Cr1_Cr4) | queue size: 1
+
+[01:00:48.051] ENTER_INTERSECTION      V17  crossed Cr1 -> Cr4 (TrafficLight_Cr1_Cr4)
+
+
+==================================================================================================================
+VEHICLE 48 (CAR) - entry=E3, arrivalTime=45,8
+==================================================================================================================
+[01:00:48.291][CREATE][id=48][type=CAR][entry=E3]
+
+    path: E3 -> Cr3 -> S
+
+[01:00:48.293][GEN][FIRST_HOP] V48  (CAR) E3 -> Cr3 path=[E3, Cr3, S]
+
+[01:00:48.301] QUEUE_IN  V48  (TrafficLight_E3_Cr3) | queue size: 8
+
+==========================================
+[01:00:48.482] Traffic Lights: 
+[TrafficLight_E1_Cr1=GREEN] [TrafficLight_Cr2_Cr1=RED] 
+==========================================
+
+[01:00:48.487] ENTER_INTERSECTION      V25  crossed E1 -> Cr1 (TrafficLight_E1_Cr1)
+
+
+==================================================================================================================
+VEHICLE 49 (CAR) - entry=E1, arrivalTime=46,1
+==================================================================================================================
+[01:00:48.621][CREATE][id=49][type=CAR][entry=E1]
+
+    path: E1 -> Cr1 -> Cr2 -> Cr5 -> S
+
+[01:00:48.624][GEN][FIRST_HOP] V49  (CAR) E1 -> Cr1 path=[E1, Cr1, Cr2, Cr5, S]
+
+[01:00:48.626] QUEUE_IN  V49  (TrafficLight_E1_Cr1) | queue size: 8
+
+
+==================================================================================================================
+VEHICLE 50 (CAR) - entry=E2, arrivalTime=46,6
+==================================================================================================================
+[01:00:49.138][CREATE][id=50][type=CAR][entry=E2]
+
+    path: E2 -> Cr2 -> Cr3 -> S
+
+[01:00:49.140][GEN][FIRST_HOP] V50  (CAR) E2 -> Cr2 path=[E2, Cr2, Cr3, S]
+
+[01:00:49.142] QUEUE_IN  V50  (TrafficLight_E2_Cr2) | queue size: 9
+
+
+==================================================================================================================
+VEHICLE 51 (CAR) - entry=E3, arrivalTime=47,4
+==================================================================================================================
+[01:00:49.949][CREATE][id=51][type=CAR][entry=E3]
+
+    path: E3 -> Cr3 -> Cr2 -> Cr5 -> S
+
+[01:00:49.951][GEN][FIRST_HOP] V51  (CAR) E3 -> Cr3 path=[E3, Cr3, Cr2, Cr5, S]
+
+[01:00:49.954] QUEUE_IN  V51  (TrafficLight_E3_Cr3) | queue size: 9
+
+[01:00:50.055] ARRIVE_TO_NEXT_INTERSECTION  V24  Cr3 -> Cr2 (socket)
+
+[01:00:50.056] ENTER_INTERSECTION      V27  crossed E3 -> Cr3 (TrafficLight_E3_Cr3)
+
+[01:00:50.057] QUEUE_IN  V24  (TrafficLight_Cr3_Cr2) | queue size: 2
+
+[01:00:51.048] ARRIVE_TO_NEXT_INTERSECTION  V23  Cr2 -> Cr3 (socket)
+
+==========================================
+[01:00:51.054] Traffic Lights: 
+[TrafficLight_E2_Cr2=RED] [TrafficLight_Cr1_Cr2=GREEN] [TrafficLight_Cr3_Cr2=RED] 
+[01:00:51.056] ARRIVE_TO_NEXT_INTERSECTION  V20  Cr5 -> S (socket)
+
+==========================================
+
+[01:00:51.058] QUEUE_IN  V23  (TrafficLight_Cr2_Cr3) | queue size: 1
+
+[01:00:51.059] ENTER_INTERSECTION      V7   crossed Cr1 -> Cr2 (TrafficLight_Cr1_Cr2)
+
+[01:00:51.063] ARRIVE_TO_NEXT_INTERSECTION  V17  Cr4 -> Cr5 (socket)
+
+[01:00:51.093] QUEUE_IN  V17  (TrafficLight_Cr4_Cr5) | queue size: 3
+
+[01:00:51.085] EXIT      V20  left the system from Cr5
+
+[01:00:51.568] ARRIVE_TO_NEXT_INTERSECTION  V25  Cr1 -> Cr2 (socket)
+
+[01:00:51.574] ENTER_INTERSECTION      V28  crossed E1 -> Cr1 (TrafficLight_E1_Cr1)
+[01:00:51.574] QUEUE_IN  V25  (TrafficLight_Cr1_Cr2) | queue size: 4
+
+
+
+==================================================================================================================
+VEHICLE 52 (CAR) - entry=E2, arrivalTime=50,8
+==================================================================================================================
+[01:00:53.304][CREATE][id=52][type=CAR][entry=E2]
+
+    path: E2 -> Cr2 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[01:00:53.325][GEN][FIRST_HOP] V52  (CAR) E2 -> Cr2 path=[E2, Cr2, Cr1, Cr4, Cr5, S]
+
+[01:00:53.327] QUEUE_IN  V52  (TrafficLight_E2_Cr2) | queue size: 10
+
+
+==================================================================================================================
+VEHICLE 53 (CAR) - entry=E3, arrivalTime=50,8
+==================================================================================================================
+[01:00:53.353][CREATE][id=53][type=CAR][entry=E3]
+
+    path: E3 -> Cr3 -> Cr2 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[01:00:53.354][GEN][FIRST_HOP] V53  (CAR) E3 -> Cr3 path=[E3, Cr3, Cr2, Cr1, Cr4, Cr5, S]
+
+[01:00:53.356] QUEUE_IN  V53  (TrafficLight_E3_Cr3) | queue size: 9
+
+
+==================================================================================================================
+VEHICLE 54 (TRUCK) - entry=E1, arrivalTime=50,8
+==================================================================================================================
+[01:00:53.392][CREATE][id=54][type=TRUCK][entry=E1]
+
+    path: E1 -> Cr1 -> Cr4 -> Cr5 -> S
+
+[01:00:53.394][GEN][FIRST_HOP] V54  (TRUCK) E1 -> Cr1 path=[E1, Cr1, Cr4, Cr5, S]
+
+[01:00:53.400] QUEUE_IN  V54  (TrafficLight_E1_Cr1) | queue size: 8
+
+[01:00:53.581] ARRIVE_TO_NEXT_INTERSECTION  V28  Cr1 -> Cr4 (socket)
+
+[01:00:53.601] ENTER_INTERSECTION      V31  crossed E1 -> Cr1 (TrafficLight_E1_Cr1)
+
+[01:00:53.613] QUEUE_IN  V28  (TrafficLight_Cr1_Cr4) | queue size: 1
+
+
+==================================================================================================================
+VEHICLE 55 (TRUCK) - entry=E2, arrivalTime=51,3
+==================================================================================================================
+[01:00:53.826][CREATE][id=55][type=TRUCK][entry=E2]
+
+    path: E2 -> Cr2 -> Cr5 -> S
+
+[01:00:53.833][GEN][FIRST_HOP] V55  (TRUCK) E2 -> Cr2 path=[E2, Cr2, Cr5, S]
+
+[01:00:53.864] QUEUE_IN  V55  (TrafficLight_E2_Cr2) | queue size: 11
+
+[01:00:54.070] ARRIVE_TO_NEXT_INTERSECTION  V7   Cr2 -> Cr3 (socket)
+
+[01:00:54.072] ENTER_INTERSECTION      V13  crossed Cr1 -> Cr2 (TrafficLight_Cr1_Cr2)
+
+[01:00:54.072] QUEUE_IN  V7   (TrafficLight_Cr2_Cr3) | queue size: 2
+
+
+==================================================================================================================
+VEHICLE 56 (CAR) - entry=E3, arrivalTime=52,1
+==================================================================================================================
+[01:00:54.655][CREATE][id=56][type=CAR][entry=E3]
+
+    path: E3 -> Cr3 -> S
+
+[01:00:54.658][GEN][FIRST_HOP] V56  (CAR) E3 -> Cr3 path=[E3, Cr3, S]
+
+[01:00:54.662] QUEUE_IN  V56  (TrafficLight_E3_Cr3) | queue size: 10
+
+==========================================
+[01:00:55.019] Traffic Lights: 
+[TrafficLight_Cr2_Cr5=RED] [TrafficLight_Cr4_Cr5=GREEN] 
+==========================================
+
+[01:00:55.023] ENTER_INTERSECTION      V9   crossed Cr4 -> Cr5 (TrafficLight_Cr4_Cr5)
+
+[01:00:55.064] ARRIVE_TO_NEXT_INTERSECTION  V27  Cr3 -> Cr2 (socket)

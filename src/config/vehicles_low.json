@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "type": "MOTORBIKE",
+    "entryId": "E1",
+    "departureTime": "",
+    "pathEToS": ["E1", "Cr1", "Cr4", "Cr5", "S"]
+  },
+  {
+    "id": 2,
+    "type": "TRUCK",
+    "entryId": "E2",
+    "departureTime": "",
+    "pathEToS": ["E2", "Cr2", "Cr5", "S"]
+  },
+  {
+    "id": 3,
+    "type": "CAR",
+    "entryId": "E3",
+    "departureTime": "",
+    "pathEToS": ["E3", "Cr3", "S"]
+  },
+  {
+    "id": 4,
+    "type": "CAR",
+    "entryId": "E1",
+    "departureTime": "",
+    "pathEToS": ["E1", "Cr1", "Cr2", "Cr5", "S"]
+  },
+  {
+    "id": 5,
+    "type": "CAR",
+    "entryId": "E2",
+    "departureTime": "",
+    "pathEToS": ["E2", "Cr2", "Cr3", "S"]
+  },
+  {
+    "id": 6,
+    "type": "MOTORBIKE",
+    "entryId": "E3",
+    "departureTime": "",
+    "pathEToS": ["E3", "Cr3", "Cr2", "Cr5", "S"]
+  },
+  {
+    "id": 7,
+    "type": "CAR",
+    "entryId": "E1",
+    "departureTime": "",
+    "pathEToS": ["E1", "Cr1", "Cr2", "Cr3", "S"]
+  },
+  {
+    "id": 8,
+    "type": "CAR",
+    "entryId": "E2",
+    "departureTime": "",
+    "pathEToS": ["E2", "Cr2", "Cr1", "Cr4", "Cr5", "S"]
+  },
+  {
+    "id": 9,
+    "type": "CAR",
+    "entryId": "E3",
+    "departureTime": "",
+    "pathEToS": ["E3", "Cr3", "Cr2", "Cr1", "Cr4", "Cr5", "S"]
+  },
+  {
+    "id": 10,
+    "type": "MOTORBIKE",
+    "entryId": "E1",
+    "departureTime": "",
+    "pathEToS": ["E1", "Cr1", "Cr4", "Cr5", "S"]
+  },
+  {
+    "id": 11,
+    "type": "CAR",
+    "entryId": "E2",
+    "departureTime": "",
+    "pathEToS": ["E2", "Cr2", "Cr5", "S"]
+  },
+  {
+    "id": 12,
+    "type": "CAR",
+    "entryId": "E3",
+    "departureTime": "",
+    "pathEToS": ["E3", "Cr3", "S"]
+  },
+  {
+    "id": 13,
+    "type": "CAR",
+    "entryId": "E1",
+    "departureTime": "",
+    "pathEToS": ["E1", "Cr1", "Cr2", "Cr5", "S"]
+  },
+  {
+    "id": 14,
+    "type": "CAR",
+    "entryId": "E2",
+    "departureTime": "",
+    "pathEToS": ["E2", "Cr2", "Cr3", "S"]
+  },
+  {
+    "id": 15,
+    "type": "MOTORBIKE",
+    "entryId": "E3",
+    "departureTime": "",
+    "pathEToS": ["E3", "Cr3", "Cr2", "Cr5", "S"]
+  },
+  {
+    "id": 16,
+    "type": "CAR",
+    "entryId": "E1",
+    "departureTime": "",
+    "pathEToS": ["E1", "Cr1", "Cr2", "Cr3", "S"]
+  },
+  {
+    "id": 17,
+    "type": "CAR",
+    "entryId": "E2",
+    "departureTime": "",
+    "pathEToS": ["E2", "Cr2", "Cr1", "Cr4", "Cr5", "S"]
+  },
+  {
+    "id": 18,
+    "type": "CAR",
+    "entryId": "E3",
+    "departureTime": "",
+    "pathEToS": ["E3", "Cr3", "Cr2", "Cr1", "Cr4", "Cr5", "S"]
+  },
+  {
+    "id": 19,
+    "type": "CAR",
+    "entryId": "E1",
+    "departureTime": "",
+    "pathEToS": ["E1", "Cr1", "Cr4", "Cr5", "S"]
+  },
+  {
+    "id": 20,
+    "type": "CAR",
+    "entryId": "E2",
+    "departureTime": "",
+    "pathEToS": ["E2", "Cr2", "Cr5", "S"]
+  },
+  {
+    "id": 21,
+    "type": "CAR",
+    "entryId": "E3",
+    "departureTime": "",
+    "pathEToS": ["E3", "Cr3", "S"]
+  },
+  {
+    "id": 22,
+    "type": "MOTORBIKE",
+    "entryId": "E1",
+    "departureTime": "",
+    "pathEToS": ["E1", "Cr1", "Cr2", "Cr5", "S"]
+  },
+  {
+    "id": 23,
+    "type": "CAR",
+    "entryId": "E2",
+    "departureTime": "",
+    "pathEToS": ["E2", "Cr2", "Cr3", "S"]
+  },
+  {
+    "id": 24,
+    "type": "TRUCK",
+    "entryId": "E3",
+    "departureTime": "",
+    "pathEToS": ["E3", "Cr3", "Cr2", "Cr5", "S"]
+  },
+  {
+    "id": 25,
+    "type": "CAR",
+    "entryId": "E1",
+    "departureTime": "",
+    "pathEToS": ["E1", "Cr1", "Cr2", "Cr3", "S"]
+  },
+  {
+    "id": 26,
+    "type": "CAR",
+    "entryId": "E2",
+    "departureTime": "",
+    "pathEToS": ["E2", "Cr2", "Cr1", "Cr4", "Cr5", "S"]
+  },
+  {
+    "id": 27,
+    "type": "TRUCK",
+    "entryId": "E3",
+    "departureTime": "",
+    "pathEToS": ["E3", "Cr3", "Cr2", "Cr1", "Cr4", "Cr5", "S"]
+  },
+  {
+    "id": 28,
+    "type": "MOTORBIKE",
+    "entryId": "E1",
+    "departureTime": "",
+    "pathEToS": ["E1", "Cr1", "Cr4", "Cr5", "S"]
+  },
+  {
+    "id": 29,
+    "type": "CAR",
+    "entryId": "E2",
+    "departureTime": "",
+    "pathEToS": ["E2", "Cr2", "Cr5", "S"]
+  },
+  {
+    "id": 30,
+    "type": "CAR",
+    "entryId": "E3",
+    "departureTime": "",
+    "pathEToS": ["E3", "Cr3", "S"]
+  }
+]
